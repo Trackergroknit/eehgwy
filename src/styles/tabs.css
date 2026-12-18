@@ -1,0 +1,23 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+/* Punji UI styles.
+   Styles for tabs. Needs tokens.css and base.css (styles.css has everything). */
+@layer punji.components {
+  .kit-tabs { position: relative; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; box-shadow: inset 0 -1px 0 var(--pu-color-border-default) }
+  .kit-tabs::-webkit-scrollbar { display: none }
+  .kit-tabs > button { appearance: none; position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: var(--pu-control-lg); padding: 0 12px; border: 0; border-radius: var(--pu-radius-control) var(--pu-radius-control) 0 0; background: transparent; color: var(--pu-color-text-muted); font: 600 14px / 1 var(--pu-font-body); white-space: nowrap; cursor: pointer; transition: background-color var(--pu-motion-fast) var(--pu-ease-out), color var(--pu-motion-fast) var(--pu-ease-out) }
+  .kit-tabs.fill > button { flex: 1 1 0; min-width: 0 }
+  .kit-tabs > button:hover { color: var(--pu-color-text); background: var(--pu-color-surface-subtle) }
+  .kit-tabs > button[aria-selected='true'] { color: var(--pu-color-text) }
+  .kit-tabs > button[aria-selected='true']::after { content: ''; position: absolute; inset-inline-start: 12px; inset-inline-end: 12px; bottom: 0; height: 2px; border-radius: 2px; background: var(--pu-color-accent) }
+  .kit-tabs > button:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: -2px }
+  .kit-tabs > button .count { font-weight: 500; font-variant-numeric: var(--pu-font-numeric) }
+  .kit-tabs.panel { gap: 2px; padding: 4px; border-radius: var(--pu-radius-control); background: var(--pu-color-surface-tint); box-shadow: none }
+  .kit-tabs.panel > button { display: grid; justify-items: center; align-content: center; gap: 3px; min-height: 48px; padding: 4px 6px; border-radius: calc(var(--pu-radius-control) - 2px); font: 600 12px / 14px var(--pu-font-body); color: var(--pu-color-text-muted) }
+  .kit-tabs.panel > button .ico { display: inline-flex }
+  .kit-tabs.panel > button .ico svg { width: 16px; height: 16px }
+  .kit-tabs.panel > button .tx { max-width: 100%; white-space: nowrap }
+  .kit-tabs.panel > button:hover { background: color-mix(in srgb, var(--pu-color-text) 6%, transparent); color: var(--pu-color-text) }
+  .kit-tabs.panel > button[aria-selected='true'] { background: var(--pu-color-surface-inverse); color: var(--pu-color-text-inverse) }
+  .kit-tabs.panel > button[aria-selected='true']::after { content: none }
+  .kit-tabs.panel > button:focus-visible { outline-offset: 2px }
+}

@@ -1,0 +1,44 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+/* App band pattern: layout only. The band sets data-theme="dark", so every token inside reads its dark value. */
+.sc-band {
+  container: sc-band / inline-size;
+  padding: calc(var(--pu-space-4) * 1.5);
+  border: 1px solid var(--pu-color-card-border);
+  border-radius: var(--pu-radius-3xl);
+  background:
+    radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--pu-color-accent) 18%, transparent), transparent 60%),
+    var(--pu-color-bg);
+  color: var(--pu-color-text);
+}
+.sc-band-in { display: grid; gap: var(--pu-space-16) calc(var(--pu-space-4) * 2); }
+.sc-band-copy { display: grid; gap: var(--pu-space-4); align-content: center; justify-items: start; min-width: 0; }
+.sc-band-copy h3 { margin: 0; font: 700 clamp(1.75rem, 1.2rem + 2vw, 2.5rem)/1.1 var(--pu-font-display); letter-spacing: -0.03em; text-wrap: balance; }
+.sc-band-lead { margin: 0; max-width: 46ch; font-size: var(--pu-text-base); line-height: 1.55; color: var(--pu-color-text-muted); }
+.sc-band-copy > :nth-child(4) { width: 100%; }
+.sc-band-actions { display: flex; flex-wrap: wrap; gap: var(--pu-space-3); }
+
+.sc-band-preview { container: sc-band-preview / inline-size; display: grid; gap: var(--pu-space-2); align-content: center; margin: 0; min-width: 0; }
+.sc-band-preview figcaption { font-size: var(--pu-text-xs); color: var(--pu-color-text-muted); }
+/* One flat panel, the same card the app uses: no device outline, no tilt. Two panes side by side when there is room. */
+.sc-band-panes {
+  display: grid;
+  gap: var(--pu-space-4) calc(var(--pu-space-4) * 1.5);
+  padding: var(--pu-space-4);
+  border: 1px solid var(--pu-color-card-border);
+  border-radius: var(--pu-radius-xl);
+  background: var(--pu-color-surface);
+}
+.sc-band-pane { display: grid; gap: var(--pu-space-2); align-content: start; min-width: 0; }
+.sc-band-eyebrow { margin: 0; font-size: var(--pu-text-xs); font-weight: 600; color: var(--pu-color-text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.sc-band-figure { margin: 0; font: 700 1.625rem/1.1 var(--pu-font-display); letter-spacing: -0.02em; }
+.sc-band-row { display: flex; align-items: center; justify-content: space-between; gap: var(--pu-space-2); }
+
+/* Sized by the panel, not the band: on a wide band the copy takes half the width, and each pane needs ~280 px. */
+@container sc-band-preview (min-width: 600px) {
+  .sc-band-panes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-band-pane + .sc-band-pane { padding-left: calc(var(--pu-space-4) * 1.5); border-left: 1px solid var(--pu-color-border); }
+}
+@container sc-band (min-width: 900px) {
+  .sc-band { padding: calc(var(--pu-space-4) * 2.5); }
+  .sc-band-in { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+}

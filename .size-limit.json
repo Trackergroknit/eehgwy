@@ -1,0 +1,2654 @@
+[
+  {
+    "name": "avatar (import from '@punji/ui/avatar')",
+    "path": "dist/avatar/Avatar.js",
+    "import": "*",
+    "limit": "510 B",
+    "gzip": true
+  },
+  {
+    "name": "button (import from '@punji/ui/button')",
+    "path": "dist/button/Button.js",
+    "import": "*",
+    "limit": "990 B",
+    "gzip": true
+  },
+  {
+    "name": "card (import from '@punji/ui/card')",
+    "path": "dist/card/Card.js",
+    "import": "*",
+    "limit": "590 B",
+    "gzip": true
+  },
+  {
+    "name": "checkbox (import from '@punji/ui/checkbox')",
+    "path": "dist/checkbox/Checkbox.js",
+    "import": "*",
+    "limit": "370 B",
+    "gzip": true
+  },
+  {
+    "name": "choice-group (import from '@punji/ui/choice-group')",
+    "path": "dist/choice-group/ChoiceGroup.js",
+    "import": "*",
+    "limit": "400 B",
+    "gzip": true
+  },
+  {
+    "name": "command-palette (import from '@punji/ui/command-palette')",
+    "path": "dist/command-palette/CommandPalette.js",
+    "import": "*",
+    "limit": "2.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "company-search (import from '@punji/ui/company-search')",
+    "path": "dist/company-search/CompanySearch.js",
+    "import": "*",
+    "limit": "3.2 kB",
+    "gzip": true
+  },
+  {
+    "name": "controls (import from '@punji/ui/controls')",
+    "path": "dist/controls/Controls.js",
+    "import": "*",
+    "limit": "1.11 kB",
+    "gzip": true
+  },
+  {
+    "name": "dialog (import from '@punji/ui/dialog')",
+    "path": "dist/dialog/Dialog.js",
+    "import": "*",
+    "limit": "3010 B",
+    "gzip": true
+  },
+  {
+    "name": "drawer (import from '@punji/ui/drawer')",
+    "path": "dist/drawer/Drawer.js",
+    "import": "*",
+    "limit": "1.65 kB",
+    "gzip": true
+  },
+  {
+    "name": "drawer-screen (import from '@punji/ui/drawer-screen')",
+    "path": "dist/drawer-screen/DrawerScreen.js",
+    "import": "*",
+    "limit": "790 B",
+    "gzip": true
+  },
+  {
+    "name": "fields (import from '@punji/ui/fields')",
+    "path": "dist/fields/Fields.js",
+    "import": "*",
+    "limit": "4.60 kB",
+    "gzip": true
+  },
+  {
+    "name": "figures (import from '@punji/ui/figures')",
+    "path": "dist/figures/Figures.js",
+    "import": "*",
+    "limit": "1490 B",
+    "gzip": true
+  },
+  {
+    "name": "filter-chip (import from '@punji/ui/filter-chip')",
+    "path": "dist/filter-chip/FilterChip.js",
+    "import": "*",
+    "limit": "0.70 kB",
+    "gzip": true
+  },
+  {
+    "name": "floating-tooltip (import from '@punji/ui/floating-tooltip')",
+    "path": "dist/floating-tooltip/FloatingTooltip.js",
+    "import": "*",
+    "limit": "920 B",
+    "gzip": true
+  },
+  {
+    "name": "info-tip (import from '@punji/ui/info-tip')",
+    "path": "dist/info-tip/InfoTip.js",
+    "import": "*",
+    "limit": "1.73 kB",
+    "gzip": true
+  },
+  {
+    "name": "inline-confirm (import from '@punji/ui/inline-confirm')",
+    "path": "dist/inline-confirm/InlineConfirm.js",
+    "import": "*",
+    "limit": "1770 B",
+    "gzip": true
+  },
+  {
+    "name": "layout (import from '@punji/ui/layout')",
+    "path": "dist/layout/Layout.js",
+    "import": "*",
+    "limit": "1130 B",
+    "gzip": true
+  },
+  {
+    "name": "list-filter (import from '@punji/ui/list-filter')",
+    "path": "dist/list-filter/ListFilter.js",
+    "import": "*",
+    "limit": "1.07 kB",
+    "gzip": true
+  },
+  {
+    "name": "live-figure (import from '@punji/ui/live-figure')",
+    "path": "dist/live-figure/LiveFigure.js",
+    "import": "*",
+    "limit": "1.29 kB",
+    "gzip": true
+  },
+  {
+    "name": "stack (import from '@punji/ui/stack')",
+    "path": "dist/stack/Stack.js",
+    "import": "*",
+    "limit": "400 B",
+    "gzip": true
+  },
+  {
+    "name": "code-block (import from '@punji/ui/code-block')",
+    "path": "dist/code-block/CodeBlock.js",
+    "import": "*",
+    "limit": "1690 B",
+    "gzip": true
+  },
+  {
+    "name": "locked-note (import from '@punji/ui/locked-note')",
+    "path": "dist/locked-note/LockedNote.js",
+    "import": "*",
+    "limit": "470 B",
+    "gzip": true
+  },
+  {
+    "name": "order-book (import from '@punji/ui/order-book')",
+    "path": "dist/order-book/OrderBookDepth.js",
+    "import": "*",
+    "limit": "1.05 kB",
+    "gzip": true
+  },
+  {
+    "name": "overlay (import from '@punji/ui/overlay')",
+    "path": "dist/overlay/Overlay.js",
+    "import": "*",
+    "limit": "2.8 kB",
+    "gzip": true
+  },
+  {
+    "name": "popover (import from '@punji/ui/popover')",
+    "path": "dist/popover/Popover.js",
+    "import": "*",
+    "limit": "1.96 kB",
+    "gzip": true
+  },
+  {
+    "name": "range-slider (import from '@punji/ui/range-slider')",
+    "path": "dist/range-slider/RangeSlider.js",
+    "import": "*",
+    "limit": "530 B",
+    "gzip": true
+  },
+  {
+    "name": "rows (import from '@punji/ui/rows')",
+    "path": "dist/rows/Rows.js",
+    "import": "*",
+    "limit": "1310 B",
+    "gzip": true
+  },
+  {
+    "name": "select (import from '@punji/ui/select')",
+    "path": "dist/select/Select.js",
+    "import": "*",
+    "limit": "1.23 kB",
+    "gzip": true
+  },
+  {
+    "name": "show-more (import from '@punji/ui/show-more')",
+    "path": "dist/show-more/ShowMore.js",
+    "import": "*",
+    "limit": "430 B",
+    "gzip": true
+  },
+  {
+    "name": "states (import from '@punji/ui/states')",
+    "path": "dist/states/States.js",
+    "import": "*",
+    "limit": "1.01 kB",
+    "gzip": true
+  },
+  {
+    "name": "stats (import from '@punji/ui/stats')",
+    "path": "dist/stats/Stats.js",
+    "import": "*",
+    "limit": "380 B",
+    "gzip": true
+  },
+  {
+    "name": "status-pill (import from '@punji/ui/status-pill')",
+    "path": "dist/status-pill/StatusPill.js",
+    "import": "*",
+    "limit": "800 B",
+    "gzip": true
+  },
+  {
+    "name": "status-tag (import from '@punji/ui/status-tag')",
+    "path": "dist/status-tag/StatusTag.js",
+    "import": "*",
+    "limit": "630 B",
+    "gzip": true
+  },
+  {
+    "name": "switch (import from '@punji/ui/switch')",
+    "path": "dist/switch/Switch.js",
+    "import": "*",
+    "limit": "380 B",
+    "gzip": true
+  },
+  {
+    "name": "table (import from '@punji/ui/table')",
+    "path": "dist/table/Table.js",
+    "import": "*",
+    "limit": "3 kB",
+    "gzip": true
+  },
+  {
+    "name": "virtual-table (import from '@punji/ui/virtual-table')",
+    "path": "dist/virtual-table/VirtualFinancialTable.js",
+    "import": "*",
+    "limit": "7.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "table-core (import from @punji/ui/table-core)",
+    "path": "dist/table-core/tableCore.js",
+    "import": "*",
+    "limit": "2.04 kB",
+    "gzip": true
+  },
+  {
+    "name": "table-export (import from '@punji/ui/table-export')",
+    "path": "dist/table-export/TableExport.js",
+    "import": "*",
+    "limit": "1.95 kB",
+    "gzip": true
+  },
+  {
+    "name": "Virtual table CSS",
+    "path": "dist/css/virtual-table.css",
+    "limit": "1.17 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "tabs (import from '@punji/ui/tabs')",
+    "path": "dist/tabs/Tabs.js",
+    "import": "*",
+    "limit": "800 B",
+    "gzip": true
+  },
+  {
+    "name": "chart-scale (import from '@punji/ui/chart-scale')",
+    "path": "dist/chart-scale/chartScale.js",
+    "import": "*",
+    "limit": "640 B",
+    "gzip": true
+  },
+  {
+    "name": "combo-step (import from '@punji/ui/combo-step')",
+    "path": "dist/combo-step/comboStep.js",
+    "import": "*",
+    "limit": "580 B",
+    "gzip": true
+  },
+  {
+    "name": "command-keys (import from '@punji/ui/command-keys')",
+    "path": "dist/command-keys/commandKeys.js",
+    "import": "*",
+    "limit": "220 B",
+    "gzip": true
+  },
+  {
+    "name": "compact (import from '@punji/ui/compact')",
+    "path": "dist/compact/compact.js",
+    "import": "*",
+    "limit": "510 B",
+    "gzip": true
+  },
+  {
+    "name": "format (import from '@punji/ui/format')",
+    "path": "dist/format/format.js",
+    "import": "*",
+    "limit": "1.78 kB",
+    "gzip": true
+  },
+  {
+    "name": "live (import from '@punji/ui/live')",
+    "path": "dist/live/live.js",
+    "import": "*",
+    "limit": "880 B",
+    "gzip": true
+  },
+  {
+    "name": "Everything (import * from '@punji/ui')",
+    "path": "dist/index.js",
+    "import": "*",
+    "limit": "311.5 kB",
+    "gzip": true
+  },
+  {
+    "name": "styles.css (all tokens and components)",
+    "path": "dist/styles.css",
+    "limit": "62.51 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "tokens.css",
+    "path": "dist/tokens.css",
+    "limit": "2.44 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Nepal utilities including calendar table",
+    "path": "dist/nepal/nepal.js",
+    "import": "*",
+    "limit": "5.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "Financial compositions",
+    "path": "dist/financial/financial.js",
+    "import": "*",
+    "limit": "7.38 kB",
+    "gzip": true
+  },
+  {
+    "name": "Button from root (tree-shaking regression)",
+    "path": "dist/index.js",
+    "import": "{ Button }",
+    "limit": "870 B",
+    "gzip": true
+  },
+  {
+    "name": "Nepal formatting without React",
+    "path": "dist/nepal/format.js",
+    "import": "*",
+    "limit": "0.89 kB",
+    "gzip": true
+  },
+  {
+    "name": "Exact minor-unit calculations without React",
+    "path": "dist/nepal/money.js",
+    "import": "*",
+    "limit": "510 B",
+    "gzip": true
+  },
+  {
+    "name": "Exact financial display factory",
+    "path": "dist/nepal/financial-format.js",
+    "import": "*",
+    "limit": "0.54 kB",
+    "gzip": true
+  },
+  {
+    "name": "Localized decimal parser",
+    "path": "dist/nepal/decimal.js",
+    "import": "*",
+    "limit": "1.39 kB",
+    "gzip": true
+  },
+  {
+    "name": "Media query hook",
+    "path": "dist/use-media-query/useMediaQuery.js",
+    "import": "*",
+    "limit": "350 B",
+    "gzip": true
+  },
+  {
+    "name": "Hydration hook",
+    "path": "dist/use-hydrated/useHydrated.js",
+    "import": "*",
+    "limit": "220 B",
+    "gzip": true
+  },
+  {
+    "name": "Stable ordering hook",
+    "path": "dist/stable-order/useStableOrder.js",
+    "import": "*",
+    "limit": "420 B",
+    "gzip": true
+  },
+  {
+    "name": "Pure key ordering",
+    "path": "dist/stable-order/keepOrder.js",
+    "import": "*",
+    "limit": "260 B",
+    "gzip": true
+  },
+  {
+    "name": "Gregorian date-only utilities without React",
+    "path": "dist/nepal/date-only.js",
+    "import": "*",
+    "limit": "0.72 kB",
+    "gzip": true
+  },
+  {
+    "name": "Market display formatters without React",
+    "path": "dist/nepal/market-format.js",
+    "import": "*",
+    "limit": "570 B",
+    "gzip": true
+  },
+  {
+    "name": "Calendar including BS conversion and shared controls",
+    "path": "dist/calendar/Calendar.js",
+    "import": "*",
+    "limit": "9.64 kB",
+    "gzip": true
+  },
+  {
+    "name": "Date pickers including Calendar",
+    "path": "dist/date-picker/DatePicker.js",
+    "import": "*",
+    "limit": "14.62 kB",
+    "gzip": true
+  },
+  {
+    "name": "Calendar and date picker CSS",
+    "path": "dist/css/calendar.css",
+    "limit": "1.49 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "percentage-input (import from '@punji/ui/percentage-input')",
+    "path": "dist/percentage-input/PercentageInput.js",
+    "import": "*",
+    "limit": "2.42 kB",
+    "gzip": true
+  },
+  {
+    "name": "otp-input (import from '@punji/ui/otp-input')",
+    "path": "dist/otp-input/OtpInput.js",
+    "import": "*",
+    "limit": "1.88 kB",
+    "gzip": true
+  },
+  {
+    "name": "statement-upload (import from '@punji/ui/statement-upload')",
+    "path": "dist/statement-upload/StatementUpload.js",
+    "import": "*",
+    "limit": "2.50 kB",
+    "gzip": true
+  },
+  {
+    "name": "date-range-presets (import from '@punji/ui/date-range-presets')",
+    "path": "dist/date-range-presets/presets.js",
+    "import": "*",
+    "limit": "1.59 kB",
+    "gzip": true
+  },
+  {
+    "name": "date-range-presets Nepal (import from '@punji/ui/date-range-presets/nepal')",
+    "path": "dist/date-range-presets/nepal.js",
+    "import": "*",
+    "limit": "3.75 kB",
+    "gzip": true
+  },
+  {
+    "name": "Percentage input CSS",
+    "path": "dist/css/percentage-input.css",
+    "limit": "0.19 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "OTP input CSS",
+    "path": "dist/css/otp-input.css",
+    "limit": "0.68 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Statement upload CSS",
+    "path": "dist/css/statement-upload.css",
+    "limit": "0.80 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Select CSS including desktop picker enhancement",
+    "path": "dist/css/select.css",
+    "limit": "1.35 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Financial calculations without React or formatters (import from '@punji/ui/calculations')",
+    "path": "dist/calculations/calculations.js",
+    "import": "*",
+    "limit": "1.98 kB",
+    "gzip": true
+  },
+  {
+    "name": "Debounce hooks",
+    "path": "dist/use-debounce/useDebounce.js",
+    "import": "*",
+    "limit": "450 B",
+    "gzip": true
+  },
+  {
+    "name": "Throttle hook",
+    "path": "dist/use-throttle/useThrottle.js",
+    "import": "*",
+    "limit": "310 B",
+    "gzip": true
+  },
+  {
+    "name": "Controllable state hook",
+    "path": "dist/use-controllable-state/useControllableState.js",
+    "import": "*",
+    "limit": "500 B",
+    "gzip": true
+  },
+  {
+    "name": "Previous value hook",
+    "path": "dist/use-previous/usePrevious.js",
+    "import": "*",
+    "limit": "220 B",
+    "gzip": true
+  },
+  {
+    "name": "Toggle hook",
+    "path": "dist/use-toggle/useToggle.js",
+    "import": "*",
+    "limit": "230 B",
+    "gzip": true
+  },
+  {
+    "name": "Clipboard hook",
+    "path": "dist/use-clipboard/useClipboard.js",
+    "import": "*",
+    "limit": "590 B",
+    "gzip": true
+  },
+  {
+    "name": "Local and session storage hooks",
+    "path": "dist/use-storage/useStorage.js",
+    "import": "*",
+    "limit": "0.95 kB",
+    "gzip": true
+  },
+  {
+    "name": "Click outside hook",
+    "path": "dist/use-click-outside/useClickOutside.js",
+    "import": "*",
+    "limit": "380 B",
+    "gzip": true
+  },
+  {
+    "name": "Pagination hook and arithmetic",
+    "path": "dist/use-pagination/usePagination.js",
+    "import": "*",
+    "limit": "0.98 kB",
+    "gzip": true
+  },
+  {
+    "name": "Table selection hook",
+    "path": "dist/use-table-selection/useTableSelection.js",
+    "import": "*",
+    "limit": "890 B",
+    "gzip": true
+  },
+  {
+    "name": "Column visibility hook",
+    "path": "dist/use-column-visibility/useColumnVisibility.js",
+    "import": "*",
+    "limit": "810 B",
+    "gzip": true
+  },
+  {
+    "name": "All hooks (import from @punji/ui/hooks)",
+    "path": "dist/hooks/hooks.js",
+    "import": "*",
+    "limit": "5.20 kB",
+    "gzip": true
+  },
+  {
+    "name": "CSV export without React or DOM",
+    "path": "dist/export/export.js",
+    "import": "*",
+    "limit": "1020 B",
+    "gzip": true
+  },
+  {
+    "name": "Browser text download",
+    "path": "dist/download/downloadText.js",
+    "import": "*",
+    "limit": "670 B",
+    "gzip": true
+  },
+  {
+    "name": "Money formatter and parser without React (import from '@punji/ui/money')",
+    "path": "dist/money/money.js",
+    "import": "*",
+    "limit": "3.96 kB",
+    "gzip": true
+  },
+  {
+    "name": "MoneyDisplay (import from '@punji/ui/money-display')",
+    "path": "dist/money-display/MoneyDisplay.js",
+    "import": "*",
+    "limit": "4.24 kB",
+    "gzip": true
+  },
+  {
+    "name": "PriceChange (import from '@punji/ui/price-change')",
+    "path": "dist/price-change/PriceChange.js",
+    "import": "*",
+    "limit": "4.70 kB",
+    "gzip": true
+  },
+  {
+    "name": "CurrencyInput (import from '@punji/ui/currency-input')",
+    "path": "dist/currency-input/CurrencyInput.js",
+    "import": "*",
+    "limit": "5.00 kB",
+    "gzip": true
+  },
+  {
+    "name": "Money CSS",
+    "path": "dist/css/money.css",
+    "limit": "400 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "retry-note (import from '@punji/ui/retry-note')",
+    "path": "dist/retry-note/RetryNote.js",
+    "import": "*",
+    "limit": "1370 B",
+    "gzip": true
+  },
+  {
+    "name": "meter (import from '@punji/ui/meter')",
+    "path": "dist/meter/Meter.js",
+    "import": "*",
+    "limit": "2.15 kB",
+    "gzip": true
+  },
+  {
+    "name": "summary-figure (import from '@punji/ui/summary-figure')",
+    "path": "dist/summary-figure/SummaryFigure.js",
+    "import": "*",
+    "limit": "636 B",
+    "gzip": true
+  },
+  {
+    "name": "check-row (import from '@punji/ui/check-row')",
+    "path": "dist/check-row/CheckRow.js",
+    "import": "*",
+    "limit": "1810 B",
+    "gzip": true
+  },
+  {
+    "name": "inline-state (import from '@punji/ui/inline-state')",
+    "path": "dist/inline-state/InlineState.js",
+    "import": "*",
+    "limit": "956 B",
+    "gzip": true
+  },
+  {
+    "name": "key-stats (import from '@punji/ui/key-stats')",
+    "path": "dist/key-stats/KeyStats.js",
+    "import": "*",
+    "limit": "604 B",
+    "gzip": true
+  },
+  {
+    "name": "fact-list (import from '@punji/ui/fact-list')",
+    "path": "dist/fact-list/FactList.js",
+    "import": "*",
+    "limit": "350 B",
+    "gzip": true
+  },
+  {
+    "name": "step-list (import from '@punji/ui/step-list')",
+    "path": "dist/step-list/StepList.js",
+    "import": "*",
+    "limit": "740 B",
+    "gzip": true
+  },
+  {
+    "name": "card-link (import from '@punji/ui/card-link')",
+    "path": "dist/card-link/CardLink.js",
+    "import": "*",
+    "limit": "910 B",
+    "gzip": true
+  },
+  {
+    "name": "link-table (import from '@punji/ui/link-table')",
+    "path": "dist/link-table/LinkTable.js",
+    "import": "*",
+    "limit": "1260 B",
+    "gzip": true
+  },
+  {
+    "name": "bars (import from '@punji/ui/bars')",
+    "path": "dist/bars/Bars.js",
+    "import": "*",
+    "limit": "1.56 kB",
+    "gzip": true
+  },
+  {
+    "name": "sparkline (import from '@punji/ui/sparkline')",
+    "path": "dist/sparkline/Sparkline.js",
+    "import": "*",
+    "limit": "920 B",
+    "gzip": true
+  },
+  {
+    "name": "column-chart (import from '@punji/ui/column-chart')",
+    "path": "dist/column-chart/ColumnChart.js",
+    "import": "*",
+    "limit": "3.4 kB",
+    "gzip": true
+  },
+  {
+    "name": "chart-math (import from '@punji/ui/chart-math')",
+    "path": "dist/chart-math/chartMath.js",
+    "import": "*",
+    "limit": "3.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "candlestick-chart (import from '@punji/ui/candlestick-chart')",
+    "path": "dist/candlestick-chart/CandlestickChart.js",
+    "import": "*",
+    "limit": "7.57 kB",
+    "gzip": true
+  },
+  {
+    "name": "chart-indicators (import from '@punji/ui/chart-indicators')",
+    "path": "dist/chart-math/indicators.js",
+    "import": "*",
+    "limit": "0.9 kB",
+    "gzip": true
+  },
+  {
+    "name": "rsi-indicator (import from '@punji/ui/rsi-indicator')",
+    "path": "dist/candlestick-chart/indicators/rsi.js",
+    "import": "*",
+    "limit": "4.58 kB",
+    "gzip": true
+  },
+  {
+    "name": "macd-indicator (import from '@punji/ui/macd-indicator')",
+    "path": "dist/candlestick-chart/indicators/macd.js",
+    "import": "*",
+    "limit": "4.66 kB",
+    "gzip": true
+  },
+  {
+    "name": "bollinger-indicator (import from '@punji/ui/bollinger-indicator')",
+    "path": "dist/candlestick-chart/indicators/bollinger.js",
+    "import": "*",
+    "limit": "4.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "vwap-indicator (import from '@punji/ui/vwap-indicator')",
+    "path": "dist/candlestick-chart/indicators/vwap.js",
+    "import": "*",
+    "limit": "4.41 kB",
+    "gzip": true
+  },
+  {
+    "name": "indicator-pane-view (import from '@punji/ui/indicator-pane-view')",
+    "path": "dist/candlestick-chart/IndicatorPaneView.js",
+    "import": "*",
+    "limit": "1.99 kB",
+    "gzip": true
+  },
+  {
+    "name": "candlestick-trading (import from '@punji/ui/candlestick-trading')",
+    "path": "dist/candlestick-chart/trading.js",
+    "import": "*",
+    "limit": "2.95 kB",
+    "gzip": true
+  },
+  {
+    "name": "candlestick-baseline (import from '@punji/ui/candlestick-baseline')",
+    "path": "dist/candlestick-chart/extensions/baseline.js",
+    "import": "*",
+    "limit": "3.29 kB",
+    "gzip": true
+  },
+  {
+    "name": "heikin-ashi (import from '@punji/ui/heikin-ashi')",
+    "path": "dist/candlestick-chart/extensions/heikinAshi.js",
+    "import": "*",
+    "limit": "3.24 kB",
+    "gzip": true
+  },
+  {
+    "name": "price-scales (import from '@punji/ui/price-scales')",
+    "path": "dist/candlestick-chart/extensions/priceScales.js",
+    "import": "*",
+    "limit": "4.16 kB",
+    "gzip": true
+  },
+  {
+    "name": "candlestick-events (import from '@punji/ui/candlestick-events')",
+    "path": "dist/candlestick-chart/extensions/events.js",
+    "import": "*",
+    "limit": "3.91 kB",
+    "gzip": true
+  },
+  {
+    "name": "candlestick-levels (import from '@punji/ui/candlestick-levels')",
+    "path": "dist/candlestick-chart/extensions/levels.js",
+    "import": "*",
+    "limit": "3.75 kB",
+    "gzip": true
+  },
+  {
+    "name": "performance-chart (import from '@punji/ui/performance-chart')",
+    "path": "dist/performance-chart/PerformanceChart.js",
+    "import": "*",
+    "limit": "6.32 kB",
+    "gzip": true
+  },
+  {
+    "name": "depth-chart (import from '@punji/ui/depth-chart')",
+    "path": "dist/depth-chart/DepthChart.js",
+    "import": "*",
+    "limit": "3.5 kB",
+    "gzip": true
+  },
+  {
+    "name": "breakdown (import from '@punji/ui/breakdown')",
+    "path": "dist/breakdown/Breakdown.js",
+    "import": "*",
+    "limit": "427 B",
+    "gzip": true
+  },
+  {
+    "name": "pagination (import from '@punji/ui/pagination')",
+    "path": "dist/pagination/Pagination.js",
+    "import": "*",
+    "limit": "2040 B",
+    "gzip": true
+  },
+  {
+    "name": "metric-tile (import from '@punji/ui/metric-tile')",
+    "path": "dist/metric-tile/MetricTile.js",
+    "import": "*",
+    "limit": "460 B",
+    "gzip": true
+  },
+  {
+    "name": "stock-table (import from '@punji/ui/stock-table')",
+    "path": "dist/stock-table/StockTable.js",
+    "import": "*",
+    "limit": "11.28 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-movers (import from '@punji/ui/market-movers')",
+    "path": "dist/market-movers/MarketMovers.js",
+    "import": "*",
+    "limit": "12.50 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-indices (import from '@punji/ui/market-indices')",
+    "path": "dist/market-indices/MarketIndices.js",
+    "import": "*",
+    "limit": "7.1 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-status (import from '@punji/ui/market-status')",
+    "path": "dist/market-status/MarketStatus.js",
+    "import": "*",
+    "limit": "3.4 kB",
+    "gzip": true
+  },
+  {
+    "name": "price-limit (import from '@punji/ui/price-limit')",
+    "path": "dist/price-limit/PriceLimitIndicator.js",
+    "import": "*",
+    "limit": "6020 B",
+    "gzip": true
+  },
+  {
+    "name": "watchlist (import from '@punji/ui/watchlist')",
+    "path": "dist/watchlist/Watchlist.js",
+    "import": "*",
+    "limit": "8.31 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-heatmap (import from '@punji/ui/market-heatmap')",
+    "path": "dist/market-heatmap/MarketHeatmap.js",
+    "import": "*",
+    "limit": "2.51 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-breadth (import from '@punji/ui/market-breadth')",
+    "path": "dist/market-breadth/MarketBreadth.js",
+    "import": "*",
+    "limit": "1.38 kB",
+    "gzip": true
+  },
+  {
+    "name": "css/market-breadth.css (MarketBreadth)",
+    "path": "dist/css/market-breadth.css",
+    "limit": "0.73 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "ledger (import from '@punji/ui/ledger')",
+    "path": "dist/ledger/ledger.js",
+    "import": "*",
+    "limit": "2.72 kB",
+    "gzip": true
+  },
+  {
+    "name": "debit-credit (import from '@punji/ui/debit-credit')",
+    "path": "dist/debit-credit/DebitCredit.js",
+    "import": "*",
+    "limit": "4.64 kB",
+    "gzip": true
+  },
+  {
+    "name": "ledger-table (import from '@punji/ui/ledger-table')",
+    "path": "dist/ledger-table/LedgerTable.js",
+    "import": "*",
+    "limit": "9.83 kB",
+    "gzip": true
+  },
+  {
+    "name": "journal-entry (import from '@punji/ui/journal-entry')",
+    "path": "dist/journal-entry/JournalEntryView.js",
+    "import": "*",
+    "limit": "8.92 kB",
+    "gzip": true
+  },
+  {
+    "name": "trial-balance (import from '@punji/ui/trial-balance')",
+    "path": "dist/trial-balance/TrialBalance.js",
+    "import": "*",
+    "limit": "9.65 kB",
+    "gzip": true
+  },
+  {
+    "name": "statement-table (import from '@punji/ui/statement-table')",
+    "path": "dist/statement-table/StatementTable.js",
+    "import": "*",
+    "limit": "9.26 kB",
+    "gzip": true
+  },
+  {
+    "name": "payment-status (import from '@punji/ui/payment-status')",
+    "path": "dist/payment-status/PaymentStatus.js",
+    "import": "*",
+    "limit": "1140 B",
+    "gzip": true
+  },
+  {
+    "name": "period-selector (import from '@punji/ui/period-selector')",
+    "path": "dist/period-selector/FinancialPeriodSelector.js",
+    "import": "*",
+    "limit": "5.48 kB",
+    "gzip": true
+  },
+  {
+    "name": "banking (import from '@punji/ui/banking')",
+    "path": "dist/banking/banking.js",
+    "import": "*",
+    "limit": "2.59 kB",
+    "gzip": true
+  },
+  {
+    "name": "account-number (import from '@punji/ui/account-number')",
+    "path": "dist/account-number/AccountNumber.js",
+    "import": "*",
+    "limit": "2.13 kB",
+    "gzip": true
+  },
+  {
+    "name": "bank-account-card (import from '@punji/ui/bank-account-card')",
+    "path": "dist/bank-account-card/BankAccountCard.js",
+    "import": "*",
+    "limit": "8.0 kB",
+    "gzip": true
+  },
+  {
+    "name": "transaction-list (import from '@punji/ui/transaction-list')",
+    "path": "dist/transaction-list/TransactionList.js",
+    "import": "*",
+    "limit": "10.55 kB",
+    "gzip": true
+  },
+  {
+    "name": "transaction-status (import from '@punji/ui/transaction-status')",
+    "path": "dist/transaction-status/TransactionStatus.js",
+    "import": "*",
+    "limit": "1110 B",
+    "gzip": true
+  },
+  {
+    "name": "payment-receipt (import from '@punji/ui/payment-receipt')",
+    "path": "dist/payment-receipt/PaymentReceipt.js",
+    "import": "*",
+    "limit": "7570 B",
+    "gzip": true
+  },
+  {
+    "name": "payment-timeline (import from '@punji/ui/payment-timeline')",
+    "path": "dist/payment-timeline/PaymentTimeline.js",
+    "import": "*",
+    "limit": "1.14 kB",
+    "gzip": true
+  },
+  {
+    "name": "bill-summary (import from '@punji/ui/bill-summary')",
+    "path": "dist/bill-summary/BillSummary.js",
+    "import": "*",
+    "limit": "9.33 kB",
+    "gzip": true
+  },
+  {
+    "name": "Bill summary CSS",
+    "path": "dist/css/bill-summary.css",
+    "limit": "0.8 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "beneficiary-selector (import from '@punji/ui/beneficiary-selector')",
+    "path": "dist/beneficiary-selector/BeneficiarySelector.js",
+    "import": "*",
+    "limit": "2.33 kB",
+    "gzip": true
+  },
+  {
+    "name": "portfolio (import from '@punji/ui/portfolio')",
+    "path": "dist/portfolio/portfolio.js",
+    "import": "*",
+    "limit": "6.67 kB",
+    "gzip": true
+  },
+  {
+    "name": "holdings-table (import from '@punji/ui/holdings-table')",
+    "path": "dist/holdings-table/HoldingsTable.js",
+    "import": "*",
+    "limit": "11.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "portfolio-allocation (import from '@punji/ui/portfolio-allocation')",
+    "path": "dist/portfolio-allocation/PortfolioAllocation.js",
+    "import": "*",
+    "limit": "6.76 kB",
+    "gzip": true
+  },
+  {
+    "name": "portfolio-overview (import from '@punji/ui/portfolio-overview')",
+    "path": "dist/portfolio-overview/PortfolioOverview.js",
+    "import": "*",
+    "limit": "7410 B",
+    "gzip": true
+  },
+  {
+    "name": "dividend-history (import from '@punji/ui/dividend-history')",
+    "path": "dist/dividend-history/DividendHistory.js",
+    "import": "*",
+    "limit": "14.16 kB",
+    "gzip": true
+  },
+  {
+    "name": "transaction-history (import from '@punji/ui/transaction-history')",
+    "path": "dist/transaction-history/TransactionHistory.js",
+    "import": "*",
+    "limit": "19.03 kB",
+    "gzip": true,
+    "entry": [
+      "index"
+    ]
+  },
+  {
+    "name": "transaction-history with the date picker panel (all chunks)",
+    "path": "dist/transaction-history/TransactionHistory.js",
+    "import": "*",
+    "limit": "25.17 kB",
+    "gzip": true
+  },
+  {
+    "name": "nepse-fees (import from '@punji/ui/nepse-fees')",
+    "path": "dist/nepse-fees/fees.js",
+    "import": "*",
+    "limit": "1.79 kB",
+    "gzip": true
+  },
+  {
+    "name": "order-ticket (import from '@punji/ui/order-ticket')",
+    "path": "dist/order-ticket/OrderTicket.js",
+    "import": "*",
+    "limit": "12010 B",
+    "gzip": true
+  },
+  {
+    "name": "order-list (import from '@punji/ui/order-list')",
+    "path": "dist/order-list/OrderList.js",
+    "import": "*",
+    "limit": "9.73 kB",
+    "gzip": true
+  },
+  {
+    "name": "trading-halt (import from '@punji/ui/trading-halt')",
+    "path": "dist/trading-halt/TradingHaltBanner.js",
+    "import": "*",
+    "limit": "1.50 kB",
+    "gzip": true
+  },
+  {
+    "name": "Order ticket CSS",
+    "path": "dist/css/order-ticket.css",
+    "limit": "0.75 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Order list CSS",
+    "path": "dist/css/order-list.css",
+    "limit": "0.40 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Trading halt CSS",
+    "path": "dist/css/trading-halt.css",
+    "limit": "0.51 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "split-pane (import from '@punji/ui/split-pane')",
+    "path": "dist/split-pane/SplitPane.js",
+    "import": "*",
+    "limit": "1.4 kB",
+    "gzip": true
+  },
+  {
+    "name": "Split pane CSS",
+    "path": "dist/css/split-pane.css",
+    "limit": "0.75 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "theme (import from '@punji/ui/theme')",
+    "path": "dist/theme/theme.js",
+    "limit": "2.74 kB",
+    "import": "*",
+    "gzip": true
+  },
+  {
+    "name": "css/contrast.css (high-contrast themes, forced colours)",
+    "path": "dist/css/contrast.css",
+    "limit": "2.42 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "use-hotkeys (import from '@punji/ui/use-hotkeys')",
+    "path": "dist/use-hotkeys/useHotkeys.js",
+    "import": "*",
+    "limit": "1.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "emvco-qr (import from '@punji/ui/emvco-qr')",
+    "path": "dist/emvco-qr/emvco.js",
+    "import": "*",
+    "limit": "3.32 kB",
+    "gzip": true
+  },
+  {
+    "name": "qr-code (import from '@punji/ui/qr-code')",
+    "path": "dist/qr-code/QrCode.js",
+    "import": "*",
+    "limit": "3.03 kB",
+    "gzip": true
+  },
+  {
+    "name": "qr-code/matrix (import from '@punji/ui/qr-code/matrix')",
+    "path": "dist/qr-code/matrix.js",
+    "import": "*",
+    "limit": "2.65 kB",
+    "gzip": true
+  },
+  {
+    "name": "payment-qr-card (import from '@punji/ui/payment-qr-card')",
+    "path": "dist/payment-qr-card/PaymentQrCard.js",
+    "import": "*",
+    "limit": "11.30 kB",
+    "gzip": true
+  },
+  {
+    "name": "amount-keypad (import from '@punji/ui/amount-keypad')",
+    "path": "dist/amount-keypad/AmountKeypad.js",
+    "import": "*",
+    "limit": "5.93 kB",
+    "gzip": true
+  },
+  {
+    "name": "pin-pad (import from '@punji/ui/pin-pad')",
+    "path": "dist/pin-pad/PinPad.js",
+    "import": "*",
+    "limit": "2.36 kB",
+    "gzip": true
+  },
+  {
+    "name": "nepal/mobile (import from '@punji/ui/nepal/mobile')",
+    "path": "dist/nepal/mobile.js",
+    "import": "*",
+    "limit": "1.04 kB",
+    "gzip": true
+  },
+  {
+    "name": "mobile-number-input (import from '@punji/ui/mobile-number-input')",
+    "path": "dist/mobile-number-input/MobileNumberInput.js",
+    "import": "*",
+    "limit": "1.97 kB",
+    "gzip": true
+  },
+  {
+    "name": "Wallet and payments CSS",
+    "path": "dist/css/wallet.css",
+    "limit": "1.70 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "invest (import from '@punji/ui/invest')",
+    "path": "dist/invest/invest.js",
+    "import": "*",
+    "limit": "3.03 kB",
+    "gzip": true
+  },
+  {
+    "name": "risk-meter (import from '@punji/ui/risk-meter')",
+    "path": "dist/risk-meter/RiskMeter.js",
+    "import": "*",
+    "limit": "0.99 kB",
+    "gzip": true
+  },
+  {
+    "name": "Risk meter CSS",
+    "path": "dist/css/risk-meter.css",
+    "limit": "0.74 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "lending (import from '@punji/ui/lending')",
+    "path": "dist/lending/lending.js",
+    "import": "*",
+    "limit": "1.69 kB",
+    "gzip": true
+  },
+  {
+    "name": "kyc (import from '@punji/ui/kyc')",
+    "path": "dist/kyc/kyc.js",
+    "import": "*",
+    "limit": "0.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "nepal-address-data (import from '@punji/ui/nepal-address-data')",
+    "path": "dist/nepal-address-data/data.js",
+    "import": "*",
+    "limit": "5.99 kB",
+    "gzip": true
+  },
+  {
+    "name": "amortisation-table (import from '@punji/ui/amortisation-table')",
+    "path": "dist/amortisation-table/AmortisationTable.js",
+    "import": "*",
+    "limit": "5.40 kB",
+    "gzip": true
+  },
+  {
+    "name": "loan-calculator (import from '@punji/ui/loan-calculator')",
+    "path": "dist/loan-calculator/LoanCalculator.js",
+    "import": "*",
+    "limit": "12.03 kB",
+    "gzip": true
+  },
+  {
+    "name": "deposit-calculator (import from '@punji/ui/deposit-calculator')",
+    "path": "dist/deposit-calculator/DepositCalculator.js",
+    "import": "*",
+    "limit": "11.80 kB",
+    "gzip": true
+  },
+  {
+    "name": "interest-rate-table (import from '@punji/ui/interest-rate-table')",
+    "path": "dist/interest-rate-table/InterestRateTable.js",
+    "import": "*",
+    "limit": "4.15 kB",
+    "gzip": true
+  },
+  {
+    "name": "id-number-input (import from '@punji/ui/id-number-input')",
+    "path": "dist/id-number-input/IdNumberInput.js",
+    "import": "*",
+    "limit": "1.61 kB",
+    "gzip": true
+  },
+  {
+    "name": "nepal-address-picker (import from '@punji/ui/nepal-address-picker')",
+    "path": "dist/nepal-address-picker/NepalAddressPicker.js",
+    "import": "*",
+    "limit": "3.05 kB",
+    "gzip": true,
+    "entry": [
+      "index"
+    ]
+  },
+  {
+    "name": "document-upload (import from '@punji/ui/document-upload')",
+    "path": "dist/document-upload/DocumentUpload.js",
+    "import": "*",
+    "limit": "2.24 kB",
+    "gzip": true
+  },
+  {
+    "name": "onboarding-wizard (import from '@punji/ui/onboarding-wizard')",
+    "path": "dist/onboarding-wizard/OnboardingWizard.js",
+    "import": "*",
+    "limit": "2110 B",
+    "gzip": true
+  },
+  {
+    "name": "remittance-tracker (import from '@punji/ui/remittance-tracker')",
+    "path": "dist/remittance-tracker/RemittanceTracker.js",
+    "import": "*",
+    "limit": "7760 B",
+    "gzip": true
+  },
+  {
+    "name": "insurance-premium-card (import from '@punji/ui/insurance-premium-card')",
+    "path": "dist/insurance-premium-card/InsurancePremiumCard.js",
+    "import": "*",
+    "limit": "5.75 kB",
+    "gzip": true
+  },
+  {
+    "name": "nepal-address-picker with the address list (all chunks)",
+    "path": "dist/nepal-address-picker/NepalAddressPicker.js",
+    "import": "*",
+    "limit": "8.99 kB",
+    "gzip": true
+  },
+  {
+    "name": "css/lending.css",
+    "path": "dist/css/lending.css",
+    "limit": "2.89 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "tax (import from '@punji/ui/tax')",
+    "path": "dist/tax/tax.js",
+    "import": "*",
+    "limit": "5.98 kB",
+    "gzip": true
+  },
+  {
+    "name": "pan-input (import from '@punji/ui/pan-input')",
+    "path": "dist/pan-input/PanInput.js",
+    "import": "*",
+    "limit": "1.32 kB",
+    "gzip": true
+  },
+  {
+    "name": "tax-invoice (import from '@punji/ui/tax-invoice')",
+    "path": "dist/tax-invoice/TaxInvoice.js",
+    "import": "*",
+    "limit": "11.78 kB",
+    "gzip": true
+  },
+  {
+    "name": "line-item-editor (import from '@punji/ui/line-item-editor')",
+    "path": "dist/line-item-editor/LineItemEditor.js",
+    "import": "*",
+    "limit": "8860 B",
+    "gzip": true
+  },
+  {
+    "name": "income-tax-calculator (import from '@punji/ui/income-tax-calculator')",
+    "path": "dist/income-tax-calculator/IncomeTaxCalculator.js",
+    "import": "*",
+    "limit": "8.77 kB",
+    "gzip": true
+  },
+  {
+    "name": "payslip (import from '@punji/ui/payslip')",
+    "path": "dist/payslip/Payslip.js",
+    "import": "*",
+    "limit": "7.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "aging-table (import from '@punji/ui/aging-table')",
+    "path": "dist/aging-table/AgingTable.js",
+    "import": "*",
+    "limit": "9.33 kB",
+    "gzip": true
+  },
+  {
+    "name": "tds-summary (import from '@punji/ui/tds-summary')",
+    "path": "dist/tds-summary/TdsSummary.js",
+    "import": "*",
+    "limit": "9.47 kB",
+    "gzip": true
+  },
+  {
+    "name": "css/tax.css (TaxInvoice, LineItemEditor, PanInput, IncomeTaxCalculator, Payslip, AgingTable, TdsSummary)",
+    "path": "dist/css/tax.css",
+    "limit": "2.47 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "trust (import from '@punji/ui/trust')",
+    "path": "dist/trust/spoofing.js",
+    "import": "*",
+    "limit": "2.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "money/iso4217 (import from '@punji/ui/money/iso4217')",
+    "path": "dist/money/iso4217.js",
+    "import": "*",
+    "limit": "1.38 kB",
+    "gzip": true
+  },
+  {
+    "name": "transfer-review (import from '@punji/ui/transfer-review')",
+    "path": "dist/transfer-review/TransferReview.js",
+    "import": "*",
+    "limit": "9.74 kB",
+    "gzip": true
+  },
+  {
+    "name": "payee-verification (import from '@punji/ui/payee-verification')",
+    "path": "dist/payee-verification/PayeeVerification.js",
+    "import": "*",
+    "limit": "4.21 kB",
+    "gzip": true
+  },
+  {
+    "name": "hold-to-confirm (import from '@punji/ui/hold-to-confirm')",
+    "path": "dist/hold-to-confirm/HoldToConfirm.js",
+    "import": "*",
+    "limit": "1.39 kB",
+    "gzip": true
+  },
+  {
+    "name": "session-timeout (import from '@punji/ui/session-timeout')",
+    "path": "dist/session-timeout/SessionTimeoutWarning.js",
+    "import": "*",
+    "limit": "1.46 kB",
+    "gzip": true
+  },
+  {
+    "name": "scam-warning (import from '@punji/ui/scam-warning')",
+    "path": "dist/scam-warning/ScamWarning.js",
+    "import": "*",
+    "limit": "3.13 kB",
+    "gzip": true
+  },
+  {
+    "name": "secure-field (import from '@punji/ui/secure-field')",
+    "path": "dist/secure-field/SecureField.js",
+    "import": "*",
+    "limit": "1.32 kB",
+    "gzip": true
+  },
+  {
+    "name": "Trust and safety CSS",
+    "path": "dist/css/trust.css",
+    "limit": "1.74 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "payments (import from '@punji/ui/payments')",
+    "path": "dist/payments/payments.js",
+    "import": "*",
+    "limit": "5.38 kB",
+    "gzip": true
+  },
+  {
+    "name": "payment-fields (import from '@punji/ui/payment-fields')",
+    "path": "dist/payment-fields/PaymentFields.js",
+    "import": "*",
+    "limit": "10.28 kB",
+    "gzip": true
+  },
+  {
+    "name": "locale (import from '@punji/ui/locale')",
+    "path": "dist/locale/locale.js",
+    "import": "*",
+    "limit": "2.24 kB",
+    "gzip": true
+  },
+  {
+    "name": "locale/ne Nepali pack (import from '@punji/ui/locale/ne')",
+    "path": "dist/locale/ne.js",
+    "import": "*",
+    "limit": "5.77 kB",
+    "gzip": true
+  },
+  {
+    "name": "locale/hi Hindi pack (import from '@punji/ui/locale/hi')",
+    "path": "dist/locale/hi.js",
+    "import": "*",
+    "limit": "5.43 kB",
+    "gzip": true
+  },
+  {
+    "name": "locale/bn Bengali pack (import from '@punji/ui/locale/bn')",
+    "path": "dist/locale/bn.js",
+    "import": "*",
+    "limit": "5.25 kB",
+    "gzip": true
+  },
+  {
+    "name": "Payment fields CSS",
+    "path": "dist/css/payment-fields.css",
+    "limit": "0.45 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "reconciliation-matcher (import from '@punji/ui/reconciliation-matcher')",
+    "path": "dist/reconciliation-matcher/ReconciliationMatcher.js",
+    "import": "*",
+    "limit": "9380 B",
+    "gzip": true
+  },
+  {
+    "name": "css/reconciliation.css (ReconciliationMatcher)",
+    "path": "dist/css/reconciliation.css",
+    "limit": "1.02 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "link (import from '@punji/ui/link')",
+    "path": "dist/link/Link.js",
+    "import": "*",
+    "limit": "900 B",
+    "gzip": true
+  },
+  {
+    "name": "menu (import from '@punji/ui/menu')",
+    "path": "dist/menu/Menu.js",
+    "import": "*",
+    "limit": "3.82 kB",
+    "gzip": true
+  },
+  {
+    "name": "Menu CSS",
+    "path": "dist/css/menu.css",
+    "limit": "830 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "row-menu (import from '@punji/ui/row-menu')",
+    "path": "dist/row-menu/RowMenu.js",
+    "import": "*",
+    "limit": "5.19 kB",
+    "gzip": true
+  },
+  {
+    "name": "breadcrumb (import from '@punji/ui/breadcrumb')",
+    "path": "dist/breadcrumb/Breadcrumb.js",
+    "import": "*",
+    "limit": "3.89 kB",
+    "gzip": true
+  },
+  {
+    "name": "Breadcrumb CSS",
+    "path": "dist/css/breadcrumb.css",
+    "limit": "500 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "accordion (import from '@punji/ui/accordion')",
+    "path": "dist/accordion/Accordion.js",
+    "import": "*",
+    "limit": "1.5 kB",
+    "gzip": true
+  },
+  {
+    "name": "Accordion CSS",
+    "path": "dist/css/accordion.css",
+    "limit": "800 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "notification-bell (import from '@punji/ui/notification-bell')",
+    "path": "dist/notification-bell/NotificationBell.js",
+    "import": "*",
+    "limit": "760 B",
+    "gzip": true
+  },
+  {
+    "name": "NotificationBell CSS",
+    "path": "dist/css/notification-bell.css",
+    "limit": "560 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "inbox-list (import from '@punji/ui/inbox-list')",
+    "path": "dist/inbox-list/InboxList.js",
+    "import": "*",
+    "limit": "2.3 kB",
+    "gzip": true
+  },
+  {
+    "name": "InboxList CSS",
+    "path": "dist/css/inbox-list.css",
+    "limit": "1.29 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "bottom-tab-bar (import from '@punji/ui/bottom-tab-bar')",
+    "path": "dist/bottom-tab-bar/BottomTabBar.js",
+    "import": "*",
+    "limit": "3.3 kB",
+    "gzip": true
+  },
+  {
+    "name": "BottomTabBar CSS",
+    "path": "dist/css/bottom-tab-bar.css",
+    "limit": "750 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "reorder-list (import from '@punji/ui/reorder-list')",
+    "path": "dist/reorder-list/ReorderList.js",
+    "import": "*",
+    "limit": "2.03 kB",
+    "gzip": true
+  },
+  {
+    "name": "ReorderList CSS",
+    "path": "dist/css/reorder-list.css",
+    "limit": "870 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "checklist (import from '@punji/ui/checklist')",
+    "path": "dist/checklist/Checklist.js",
+    "import": "*",
+    "limit": "800 B",
+    "gzip": true
+  },
+  {
+    "name": "Checklist CSS",
+    "path": "dist/css/checklist.css",
+    "limit": "850 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "locked-cell (import from '@punji/ui/locked-cell')",
+    "path": "dist/locked-cell/LockedCell.js",
+    "import": "*",
+    "limit": "580 B",
+    "gzip": true
+  },
+  {
+    "name": "LockedCell CSS",
+    "path": "dist/css/locked-cell.css",
+    "limit": "230 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "locked-preview (import from '@punji/ui/locked-preview')",
+    "path": "dist/locked-preview/LockedPreview.js",
+    "import": "*",
+    "limit": "1.16 kB",
+    "gzip": true
+  },
+  {
+    "name": "LockedPreview CSS",
+    "path": "dist/css/locked-preview.css",
+    "limit": "830 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "fx-rate (import from '@punji/ui/fx-rate')",
+    "path": "dist/fx-rate/FxRate.js",
+    "import": "*",
+    "limit": "2.9 kB",
+    "gzip": true
+  },
+  {
+    "name": "FxRate CSS",
+    "path": "dist/css/fx-rate.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "data-freshness (import from '@punji/ui/data-freshness')",
+    "path": "dist/data-freshness/DataFreshness.js",
+    "import": "*",
+    "limit": "1.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "DataFreshness CSS",
+    "path": "dist/css/data-freshness.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "status-banner (import from '@punji/ui/status-banner')",
+    "path": "dist/status-banner/StatusBanner.js",
+    "import": "*",
+    "limit": "2.1 kB",
+    "gzip": true
+  },
+  {
+    "name": "StatusBanner CSS",
+    "path": "dist/css/status-banner.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "instrument-header (import from '@punji/ui/instrument-header')",
+    "path": "dist/instrument-header/InstrumentHeader.js",
+    "import": "*",
+    "limit": "5.79 kB",
+    "gzip": true
+  },
+  {
+    "name": "InstrumentHeader CSS",
+    "path": "dist/css/instrument-header.css",
+    "limit": "0.75 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "broker-badge (import from '@punji/ui/broker-badge')",
+    "path": "dist/broker-badge/BrokerBadge.js",
+    "import": "*",
+    "limit": "0.42 kB",
+    "gzip": true
+  },
+  {
+    "name": "BrokerBadge CSS",
+    "path": "dist/css/broker-badge.css",
+    "limit": "0.55 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "headline-list (import from '@punji/ui/headline-list')",
+    "path": "dist/headline-list/HeadlineList.js",
+    "import": "*",
+    "limit": "0.95 kB",
+    "gzip": true
+  },
+  {
+    "name": "HeadlineList CSS",
+    "path": "dist/css/headline-list.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "rating-scale (import from '@punji/ui/rating-scale')",
+    "path": "dist/rating-scale/RatingScale.js",
+    "import": "*",
+    "limit": "0.64 kB",
+    "gzip": true
+  },
+  {
+    "name": "RatingScale CSS",
+    "path": "dist/css/rating-scale.css",
+    "limit": "0.6 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "rating-chip (import from '@punji/ui/rating-chip')",
+    "path": "dist/rating-chip/RatingChip.js",
+    "import": "*",
+    "limit": "0.44 kB",
+    "gzip": true
+  },
+  {
+    "name": "RatingChip CSS",
+    "path": "dist/css/rating-chip.css",
+    "limit": "0.55 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "rating-change-row (import from '@punji/ui/rating-change-row')",
+    "path": "dist/rating-change-row/RatingChangeRow.js",
+    "import": "*",
+    "limit": "1.95 kB",
+    "gzip": true
+  },
+  {
+    "name": "RatingChangeRow CSS",
+    "path": "dist/css/rating-change-row.css",
+    "limit": "1.28 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "month-strip (import from '@punji/ui/month-strip')",
+    "path": "dist/month-strip/MonthStrip.js",
+    "import": "*",
+    "limit": "0.47 kB",
+    "gzip": true
+  },
+  {
+    "name": "MonthStrip CSS",
+    "path": "dist/css/month-strip.css",
+    "limit": "0.52 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "bar-list (import from '@punji/ui/bar-list')",
+    "path": "dist/bar-list/BarList.js",
+    "import": "*",
+    "limit": "1.03 kB",
+    "gzip": true
+  },
+  {
+    "name": "BarList CSS",
+    "path": "dist/css/bar-list.css",
+    "limit": "0.72 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "alert-row (import from '@punji/ui/alert-row')",
+    "path": "dist/alert-row/AlertRow.js",
+    "import": "*",
+    "limit": "2.15 kB",
+    "gzip": true
+  },
+  {
+    "name": "AlertRow CSS",
+    "path": "dist/css/alert-row.css",
+    "limit": "2.15 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "alert-summary (import from '@punji/ui/alert-summary')",
+    "path": "dist/alert-summary/AlertSummary.js",
+    "import": "*",
+    "limit": "0.71 kB",
+    "gzip": true
+  },
+  {
+    "name": "AlertSummary CSS",
+    "path": "dist/css/alert-summary.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "alert-distance (import from '@punji/ui/alert-distance')",
+    "path": "dist/alert-distance/alertDistance.js",
+    "import": "*",
+    "limit": "0.4 kB",
+    "gzip": true
+  },
+  {
+    "name": "alert-target (import from '@punji/ui/alert-target')",
+    "path": "dist/alert-target/alertTarget.js",
+    "import": "*",
+    "limit": "0.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "table-totals (import from @punji/ui/table-totals)",
+    "path": "dist/table-totals/tableTotals.js",
+    "import": "*",
+    "limit": "1.76 kB",
+    "gzip": true
+  },
+  {
+    "name": "table-presets (import from @punji/ui/table-presets)",
+    "path": "dist/table-presets/tablePresets.js",
+    "import": "*",
+    "limit": "5.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "tanstack-table (import from '@punji/ui/tanstack-table')",
+    "path": "dist/tanstack-table/tanstackTable.js",
+    "import": "*",
+    "limit": "4.45 kB",
+    "gzip": true
+  },
+  {
+    "name": "ag-grid (import from '@punji/ui/ag-grid')",
+    "path": "dist/ag-grid/agGrid.js",
+    "import": "*",
+    "limit": "4.5 kB",
+    "gzip": true
+  },
+  {
+    "name": "mui-x-grid (import from '@punji/ui/mui-x-grid')",
+    "path": "dist/mui-x-grid/muiXGrid.js",
+    "import": "*",
+    "limit": "4.55 kB",
+    "gzip": true
+  },
+  {
+    "name": "chart-a11y (import from '@punji/ui/chart-a11y')",
+    "path": "dist/chart-a11y/ChartA11yShell.js",
+    "import": "*",
+    "limit": "1.3 kB",
+    "gzip": true
+  },
+  {
+    "name": "waterfall-chart (import from '@punji/ui/waterfall-chart')",
+    "path": "dist/waterfall-chart/WaterfallChart.js",
+    "import": "*",
+    "limit": "7.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "cash-flow-chart (import from '@punji/ui/cash-flow-chart')",
+    "path": "dist/cash-flow-chart/CashFlowChart.js",
+    "import": "*",
+    "limit": "7.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "net-worth-chart (import from '@punji/ui/net-worth-chart')",
+    "path": "dist/net-worth-chart/NetWorthChart.js",
+    "import": "*",
+    "limit": "7.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "range-selector (import from '@punji/ui/range-selector')",
+    "path": "dist/range-selector/RangeSelector.js",
+    "import": "*",
+    "limit": "1.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "Money charts CSS",
+    "path": "dist/css/money-charts.css",
+    "limit": "0.6 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "icons: one icon (import { IconBell } from '@punji/ui/icons')",
+    "path": "dist/icons/Icons.js",
+    "import": "{ IconBell }",
+    "limit": "600 B",
+    "gzip": true
+  },
+  {
+    "name": "icons: Icon with every glyph (import { Icon } from '@punji/ui/icons')",
+    "path": "dist/icons/Icons.js",
+    "import": "{ Icon }",
+    "limit": "7.5 kB",
+    "gzip": true
+  },
+  {
+    "name": "sankey-chart (import from '@punji/ui/sankey-chart')",
+    "path": "dist/sankey-chart/SankeyChart.js",
+    "import": "*",
+    "limit": "9.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "earnings-chart (import from '@punji/ui/earnings-chart')",
+    "path": "dist/earnings-chart/EarningsChart.js",
+    "import": "*",
+    "limit": "8.9 kB",
+    "gzip": true
+  },
+  {
+    "name": "balance-history-chart (import from '@punji/ui/balance-history-chart')",
+    "path": "dist/balance-history-chart/BalanceHistoryChart.js",
+    "import": "*",
+    "limit": "8.2 kB",
+    "gzip": true
+  },
+  {
+    "name": "Statement charts CSS",
+    "path": "dist/css/statement-charts.css",
+    "limit": "1.4 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "score-radar (import from '@punji/ui/score-radar')",
+    "path": "dist/score-radar/ScoreRadar.js",
+    "import": "*",
+    "limit": "4.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "fair-value-bar (import from '@punji/ui/fair-value-bar')",
+    "path": "dist/fair-value-bar/FairValueBar.js",
+    "import": "*",
+    "limit": "3.8 kB",
+    "gzip": true
+  },
+  {
+    "name": "price-target-chart (import from '@punji/ui/price-target-chart')",
+    "path": "dist/price-target-chart/PriceTargetChart.js",
+    "import": "*",
+    "limit": "6.15 kB",
+    "gzip": true
+  },
+  {
+    "name": "Fundamentals charts CSS",
+    "path": "dist/css/fundamentals-charts.css",
+    "limit": "1.7 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "lightweight-charts (import from '@punji/ui/lightweight-charts')",
+    "path": "dist/lightweight-charts/lightweightCharts.js",
+    "import": "*",
+    "limit": "8.4 kB",
+    "gzip": true
+  },
+  {
+    "name": "echarts (import from '@punji/ui/echarts')",
+    "path": "dist/echarts/echarts.js",
+    "import": "*",
+    "limit": "7.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "theme-provider (import from '@punji/ui/theme-provider')",
+    "path": "dist/theme-provider/ThemeProvider.js",
+    "limit": "1680 B",
+    "import": "*",
+    "gzip": true
+  },
+  {
+    "name": "private-amount (import from '@punji/ui/private-amount')",
+    "path": "dist/private-amount/PrivateAmount.js",
+    "import": "*",
+    "limit": "1780 B",
+    "gzip": true
+  },
+  {
+    "name": "PrivateAmount CSS",
+    "path": "dist/css/private-amount.css",
+    "limit": "160 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "skip-link (import from '@punji/ui/skip-link')",
+    "path": "dist/skip-link/SkipLink.js",
+    "import": "*",
+    "limit": "470 B",
+    "gzip": true
+  },
+  {
+    "name": "SkipLink CSS",
+    "path": "dist/css/skip-link.css",
+    "limit": "290 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "route-announcer (import from '@punji/ui/route-announcer')",
+    "path": "dist/route-announcer/RouteAnnouncer.js",
+    "import": "*",
+    "limit": "610 B",
+    "gzip": true
+  },
+  {
+    "name": "RouteAnnouncer CSS",
+    "path": "dist/css/route-announcer.css",
+    "limit": "160 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "card-section (import from '@punji/ui/card-section')",
+    "path": "dist/card-section/CardSection.js",
+    "import": "*",
+    "limit": "510 B",
+    "gzip": true
+  },
+  {
+    "name": "CardSection CSS",
+    "path": "dist/css/card-section.css",
+    "limit": "550 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "setting-row (import from '@punji/ui/setting-row')",
+    "path": "dist/setting-row/SettingRow.js",
+    "import": "*",
+    "limit": "1750 B",
+    "gzip": true
+  },
+  {
+    "name": "SettingRow CSS",
+    "path": "dist/css/setting-row.css",
+    "limit": "920 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "link-row (import from '@punji/ui/link-row')",
+    "path": "dist/link-row/LinkRow.js",
+    "import": "*",
+    "limit": "1080 B",
+    "gzip": true
+  },
+  {
+    "name": "LinkRow CSS",
+    "path": "dist/css/link-row.css",
+    "limit": "870 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "scroll-table (import from '@punji/ui/scroll-table')",
+    "path": "dist/scroll-table/ScrollTable.js",
+    "import": "*",
+    "limit": "2.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "ScrollTable CSS",
+    "path": "dist/css/scroll-table.css",
+    "limit": "0.8 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Table print CSS",
+    "path": "dist/css/table-print.css",
+    "limit": "0.9 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "article: Callout (import { Callout } from '@punji/ui/article')",
+    "path": "dist/article/Article.js",
+    "import": "{ Callout }",
+    "limit": "720 B",
+    "gzip": true
+  },
+  {
+    "name": "article (import * from '@punji/ui/article')",
+    "path": "dist/article/Article.js",
+    "import": "*",
+    "limit": "6.23 kB",
+    "gzip": true
+  },
+  {
+    "name": "article-toc (import * from '@punji/ui/article-toc')",
+    "path": "dist/article/extractToc.js",
+    "import": "*",
+    "limit": "570 B",
+    "gzip": true
+  },
+  {
+    "name": "faq (import * from '@punji/ui/faq')",
+    "path": "dist/faq/Faq.js",
+    "import": "*",
+    "limit": "1.7 kB",
+    "gzip": true
+  },
+  {
+    "name": "faq-json-ld (import * from '@punji/ui/faq-json-ld')",
+    "path": "dist/faq/jsonLd.js",
+    "import": "*",
+    "limit": "440 B",
+    "gzip": true
+  },
+  {
+    "name": "prompt-card (import * from '@punji/ui/prompt-card')",
+    "path": "dist/prompt-card/PromptCard.js",
+    "import": "*",
+    "limit": "560 B",
+    "gzip": true
+  },
+  {
+    "name": "Article kit CSS",
+    "path": "dist/css/article.css",
+    "limit": "1.8 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Faq CSS",
+    "path": "dist/css/faq.css",
+    "limit": "480 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "PromptCard CSS",
+    "path": "dist/css/prompt-card.css",
+    "limit": "600 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "range-editor (import from '@punji/ui/range-editor')",
+    "path": "dist/range-editor/RangeEditor.js",
+    "import": "*",
+    "limit": "6.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "RangeEditor CSS",
+    "path": "dist/css/range-editor.css",
+    "limit": "820 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "filter-menu (import from '@punji/ui/filter-menu')",
+    "path": "dist/filter-menu/FilterMenu.js",
+    "import": "*",
+    "limit": "1.12 kB",
+    "gzip": true
+  },
+  {
+    "name": "FilterMenu CSS",
+    "path": "dist/css/filter-menu.css",
+    "limit": "880 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "preset-tile (import from '@punji/ui/preset-tile')",
+    "path": "dist/preset-tile/PresetTile.js",
+    "import": "*",
+    "limit": "690 B",
+    "gzip": true
+  },
+  {
+    "name": "PresetTile CSS",
+    "path": "dist/css/preset-tile.css",
+    "limit": "910 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "filter-bar (import from '@punji/ui/filter-bar')",
+    "path": "dist/filter-bar/FilterBar.js",
+    "import": "*",
+    "limit": "9.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "FilterBar CSS",
+    "path": "dist/css/filter-bar.css",
+    "limit": "230 B",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "filter-url (import from '@punji/ui/filter-url')",
+    "path": "dist/filter-url/FilterUrl.js",
+    "import": "*",
+    "limit": "2.02 kB",
+    "gzip": true
+  },
+  {
+    "name": "use-url-filters (import from '@punji/ui/use-url-filters')",
+    "path": "dist/use-url-filters/useUrlFilters.js",
+    "import": "*",
+    "limit": "2.26 kB",
+    "gzip": true
+  },
+  {
+    "name": "month-grid (import from '@punji/ui/month-grid')",
+    "path": "dist/month-grid/MonthGrid.js",
+    "import": "*",
+    "limit": "2.51 kB",
+    "gzip": true
+  },
+  {
+    "name": "returns-heat-table (import from '@punji/ui/returns-heat-table')",
+    "path": "dist/returns-heat-table/ReturnsHeatTable.js",
+    "import": "*",
+    "limit": "1.23 kB",
+    "gzip": true
+  },
+  {
+    "name": "histogram (import from '@punji/ui/histogram')",
+    "path": "dist/histogram/Histogram.js",
+    "import": "*",
+    "limit": "2.09 kB",
+    "gzip": true
+  },
+  {
+    "name": "correlation-matrix (import from '@punji/ui/correlation-matrix')",
+    "path": "dist/correlation-matrix/CorrelationMatrix.js",
+    "import": "*",
+    "limit": "1.36 kB",
+    "gzip": true
+  },
+  {
+    "name": "Heat tables CSS",
+    "path": "dist/css/heat-tables.css",
+    "limit": "2.20 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "Nepal formatting without calendar or React",
+    "path": "dist/nepal/format.js",
+    "import": "*",
+    "limit": "0.89 kB",
+    "gzip": true
+  },
+  {
+    "name": "Exact minor-unit calculations without calendar or React",
+    "path": "dist/nepal/money.js",
+    "import": "*",
+    "limit": "510 B",
+    "gzip": true
+  },
+  {
+    "name": "Gregorian date-only utilities without converter or React",
+    "path": "dist/nepal/date-only.js",
+    "import": "*",
+    "limit": "0.72 kB",
+    "gzip": true
+  },
+  {
+    "name": "Market display formatters without converter or React",
+    "path": "dist/nepal/market-format.js",
+    "import": "*",
+    "limit": "570 B",
+    "gzip": true
+  },
+  {
+    "name": "payoff-chart (import from '@punji/ui/payoff-chart')",
+    "path": "dist/payoff-chart/PayoffChart.js",
+    "import": "*",
+    "limit": "10.1 kB",
+    "gzip": true
+  },
+  {
+    "name": "PayoffChart CSS",
+    "path": "dist/css/payoff-chart.css",
+    "limit": "0.95 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "volatility-smile (import from '@punji/ui/volatility-smile')",
+    "path": "dist/volatility-smile/VolatilitySmile.js",
+    "import": "*",
+    "limit": "5.2 kB",
+    "gzip": true
+  },
+  {
+    "name": "VolatilitySmile CSS",
+    "path": "dist/css/volatility-smile.css",
+    "limit": "1.2 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "economic-calendar (import from '@punji/ui/economic-calendar')",
+    "path": "dist/economic-calendar/EconomicCalendar.js",
+    "import": "*",
+    "limit": "8.6 kB",
+    "gzip": true
+  },
+  {
+    "name": "earnings-calendar (import from '@punji/ui/earnings-calendar')",
+    "path": "dist/earnings-calendar/EarningsCalendar.js",
+    "import": "*",
+    "limit": "8.65 kB",
+    "gzip": true
+  },
+  {
+    "name": "chart-payoff (import from '@punji/ui/chart-payoff')",
+    "path": "dist/chart-math/payoff.js",
+    "import": "*",
+    "limit": "1.27 kB",
+    "gzip": true
+  },
+  {
+    "name": "klinecharts (import from '@punji/ui/klinecharts')",
+    "path": "dist/klinecharts/klinecharts.js",
+    "import": "*",
+    "limit": "8.65 kB",
+    "gzip": true
+  },
+  {
+    "name": "EventCalendars CSS",
+    "path": "dist/css/event-calendars.css",
+    "limit": "0.75 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "chart-price-only (import from '@punji/ui/chart-price-only')",
+    "path": "dist/chart-math/priceOnly.js",
+    "import": "*",
+    "limit": "2.55 kB",
+    "gzip": true
+  },
+  {
+    "name": "chart-breadth (import from '@punji/ui/chart-breadth')",
+    "path": "dist/chart-math/breadth.js",
+    "import": "*",
+    "limit": "0.85 kB",
+    "gzip": true
+  },
+  {
+    "name": "price-only-chart (import from '@punji/ui/price-only-chart')",
+    "path": "dist/price-only-chart/PriceOnlyChart.js",
+    "import": "*",
+    "limit": "3.61 kB",
+    "gzip": true
+  },
+  {
+    "name": "renko-type (import from '@punji/ui/renko-type')",
+    "path": "dist/price-only-chart/types/renko.js",
+    "import": "*",
+    "limit": "2.31 kB",
+    "gzip": true
+  },
+  {
+    "name": "kagi-type (import from '@punji/ui/kagi-type')",
+    "path": "dist/price-only-chart/types/kagi.js",
+    "import": "*",
+    "limit": "2.28 kB",
+    "gzip": true
+  },
+  {
+    "name": "point-figure-type (import from '@punji/ui/point-figure-type')",
+    "path": "dist/price-only-chart/types/pointFigure.js",
+    "import": "*",
+    "limit": "2.24 kB",
+    "gzip": true
+  },
+  {
+    "name": "line-break-type (import from '@punji/ui/line-break-type')",
+    "path": "dist/price-only-chart/types/lineBreak.js",
+    "import": "*",
+    "limit": "1.92 kB",
+    "gzip": true
+  },
+  {
+    "name": "range-bars-type (import from '@punji/ui/range-bars-type')",
+    "path": "dist/price-only-chart/types/rangeBars.js",
+    "import": "*",
+    "limit": "2.11 kB",
+    "gzip": true
+  },
+  {
+    "name": "breadth-chart (import from '@punji/ui/breadth-chart')",
+    "path": "dist/breadth-chart/BreadthChart.js",
+    "import": "*",
+    "limit": "5.06 kB",
+    "gzip": true
+  },
+  {
+    "name": "fan-chart (import from '@punji/ui/fan-chart')",
+    "path": "dist/fan-chart/FanChart.js",
+    "import": "*",
+    "limit": "5.59 kB",
+    "gzip": true
+  },
+  {
+    "name": "FanChart CSS",
+    "path": "dist/css/fan-chart.css",
+    "limit": "0.51 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "rolling-returns-chart (import from '@punji/ui/rolling-returns-chart')",
+    "path": "dist/rolling-returns-chart/RollingReturnsChart.js",
+    "import": "*",
+    "limit": "5.06 kB",
+    "gzip": true
+  },
+  {
+    "name": "RollingReturnsChart CSS",
+    "path": "dist/css/rolling-returns-chart.css",
+    "limit": "0.54 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "risk-return-scatter (import from '@punji/ui/risk-return-scatter')",
+    "path": "dist/risk-return-scatter/RiskReturnScatter.js",
+    "import": "*",
+    "limit": "5.21 kB",
+    "gzip": true
+  },
+  {
+    "name": "RiskReturnScatter CSS",
+    "path": "dist/css/risk-return-scatter.css",
+    "limit": "0.42 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "yield-curve-chart (import from '@punji/ui/yield-curve-chart')",
+    "path": "dist/yield-curve-chart/YieldCurveChart.js",
+    "import": "*",
+    "limit": "5.05 kB",
+    "gzip": true
+  },
+  {
+    "name": "YieldCurveChart CSS",
+    "path": "dist/css/yield-curve-chart.css",
+    "limit": "0.56 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "style-grid (import from '@punji/ui/style-grid')",
+    "path": "dist/style-grid/StyleGrid.js",
+    "import": "*",
+    "limit": "3.09 kB",
+    "gzip": true
+  },
+  {
+    "name": "StyleGrid CSS",
+    "path": "dist/css/style-grid.css",
+    "limit": "0.63 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "seasonality-chart (import from '@punji/ui/seasonality-chart')",
+    "path": "dist/seasonality-chart/SeasonalityChart.js",
+    "import": "*",
+    "limit": "4.67 kB",
+    "gzip": true
+  },
+  {
+    "name": "SeasonalityChart CSS",
+    "path": "dist/css/seasonality-chart.css",
+    "limit": "0.32 kB",
+    "rolldown": false,
+    "gzip": true
+  },
+  {
+    "name": "volume-profile (import from '@punji/ui/volume-profile')",
+    "path": "dist/volume-profile/VolumeProfile.js",
+    "import": "*",
+    "limit": "5.25 kB",
+    "gzip": true
+  },
+  {
+    "name": "market-heatmap-grouped (import from '@punji/ui/market-heatmap-grouped')",
+    "path": "dist/market-heatmap/GroupedMarketHeatmap.js",
+    "import": "*",
+    "limit": "5.8 kB",
+    "gzip": true
+  },
+  {
+    "name": "punji-icon (import from '@punji/ui/punji-icon'), the whole Punji icon set's data",
+    "path": "dist/punji-icon/PunjiIcon.js",
+    "import": "*",
+    "limit": "9 kB",
+    "gzip": true
+  },
+  {
+    "name": "PunjiIcon CSS",
+    "path": "dist/css/punji-icon.css",
+    "limit": "0.5 kB",
+    "rolldown": false,
+    "gzip": true
+  }
+]

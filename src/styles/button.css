@@ -1,0 +1,28 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+/* Punji UI styles.
+   Styles for button. Needs tokens.css and base.css (styles.css has everything). */
+@layer punji.components {
+  a.kit-btn[target='_blank']:not(.icon)::after { content: ''; flex: none; width: 14px; height: 14px; margin-inline-start: 2px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M9 7h8v8'/%3E%3C/svg%3E") center / contain no-repeat }
+  .kit-btn { --h: var(--pu-control-md); appearance: none; position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: var(--h); padding: 0 14px; border: 1px solid transparent; border-radius: var(--pu-radius-control); font: 600 14px / 1 var(--pu-font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--pu-motion-fast) var(--pu-ease-out), color var(--pu-motion-fast) var(--pu-ease-out) }
+  .kit-btn.sm { --h: var(--pu-control-sm); padding: 0 12px; font-size: 13px }
+  .kit-btn.lg { --h: var(--pu-control-lg); padding: 0 18px; gap: 8px; font-size: 15px }
+  .kit-btn.icon { width: var(--h); padding: 0 }
+  .kit-btn.stacked { flex-direction: column; height: auto; min-height: 64px; padding: var(--pu-space-2) 4px; gap: 4px; font-size: var(--pu-text-xs); line-height: 1.2; text-align: center; white-space: normal }
+  .kit-btn > svg { flex: none; width: 16px; height: 16px }
+  .kit-btn-ico { display: inline-flex; flex: none }
+  .kit-btn-ico svg { width: 16px; height: 16px }
+  .kit-btn.sm .kit-spin { width: 14px; height: 14px }
+  .kit-btn.primary { background: var(--pu-color-accent-fill); color: var(--pu-color-on-accent-fill) }
+  .kit-btn.primary:hover:not(:disabled, [aria-disabled='true']) { background: var(--pu-color-accent-fill-hover) }
+  .kit-btn.secondary { background: var(--pu-color-surface-tint); color: var(--pu-color-text) }
+  .kit-btn.secondary:hover:not(:disabled, [aria-disabled='true']) { background: color-mix(in srgb, var(--pu-color-text) 12%, var(--pu-color-surface-tint)) }
+  .kit-btn.ghost { background: transparent; color: var(--pu-color-text) }
+  .kit-btn.ghost:hover:not(:disabled, [aria-disabled='true']) { background: var(--pu-color-surface-tint) }
+  .kit-btn.danger { background: var(--pu-color-loss); color: var(--pu-color-on-loss) }
+  .kit-btn.danger:hover:not(:disabled, [aria-disabled='true']) { background: color-mix(in srgb, var(--pu-color-loss) 88%, var(--pu-color-text)) }
+  .kit-btn.block { display: flex; width: 100% }
+  .kit-btn:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  .kit-btn:disabled, .kit-btn[aria-disabled='true'] { opacity: 0.5; cursor: not-allowed }
+  .kit-btn[aria-busy='true'] { cursor: progress }
+  @media (pointer: coarse) { .kit-btn::after { content: ''; position: absolute; inset: min(0px, calc((var(--h) - var(--pu-tap-min)) / 2)) } }
+}

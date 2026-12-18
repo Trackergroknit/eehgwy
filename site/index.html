@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#e4e7de" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <!--seo-head-->
+    <script>
+      // Apply the saved theme before first paint (no flash). Mirrors src/app/theme.ts.
+      try {
+        var t = JSON.parse(localStorage.getItem('punji-docs-theme'));
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+    <noscript>
+      <!-- Without JavaScript the page tabs cannot switch, so every panel shows, each under its own heading. -->
+      <style>
+        .doc-panel[hidden] { display: block !important; }
+        .doc-panel-h { position: static !important; width: auto !important; height: auto !important; clip-path: none !important; margin: 8px 0 16px; font-size: 24px; }
+        .doc-tabs { position: static !important; }
+        .doc-theme, .doc-search, .doc-menu-btn, .doc-copy, .doc-badge-copy, .doc-demo-tools { display: none !important; }
+      </style>
+    </noscript>
+    <!-- Cloudflare Web Analytics: cookieless page views and Web Vitals for design.punji.app (no personal data, no consent banner).
+         Allowed by the CSP in scripts/site-headers.mjs; the preview frame does not load it, so examples are not counted twice. -->
+    <script>
+      // Only the published site reports: local, preview and CI servers would send cross-origin beacons that fail.
+      if (location.hostname === 'design.punji.app') {
+        var b = document.createElement('script');
+        b.defer = true;
+        b.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+        b.setAttribute('data-cf-beacon', '{"token": "cce685dc66f949dc9b39456eb7bd74fd", "spa": true}');
+        document.head.appendChild(b);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,460 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+/* Punji UI styles.
+   Design tokens, mapped from Punji's theme to --pu-* (docs/tokens.md).
+   Light and dark follow the system; force one with data-theme="light" | "dark"
+   (or "light-hc" | "dark-hc" with contrast.css) on any element. Density:
+   data-pu-density="compact" | "comfortable" (default) | "spacious" on any
+   element resizes controls, fields, table cells and rows below it. Override any token on :root or a subtree; everything is in
+   cascade layers, so your own unlayered CSS wins without !important. */
+@layer punji.tokens {
+  /* Stacking scale. Gaps leave room for a layer of your own between two steps. Low to high: page
+     content, sticky bars, field dropdowns, overlay backdrops (drawer, sheet, command palette),
+     full-screen modals, popovers (above modals so a menu opened inside a drawer shows), toasts
+     (above modals), tooltips, then the skip link. Small local stacking inside one component (a
+     sticky table header at 2 or 3) stays a literal. */
+  :root {
+    --pu-z-base: 0;
+    --pu-z-raised: 1;
+    --pu-z-sticky: 100;
+    --pu-z-dropdown: 200;
+    --pu-z-overlay: 1000;
+    --pu-z-modal: 1100;
+    --pu-z-popover: 1200;
+    --pu-z-toast: 1300;
+    --pu-z-tooltip: 1400;
+    --pu-z-skip-link: 1500;
+  }
+  :root,
+  [data-theme='light'] {
+    color-scheme: light;
+    --pu-ambient: none;
+    --pu-color-btn-line: #7a7e78;
+    --pu-color-chart-fill: rgba(200, 242, 61, 0.3);
+    --pu-color-focus-ring: #3f6a00;
+    --pu-color-info: #2a62c4;
+    --pu-color-inverse-shimmer: rgba(255, 255, 255, 0.07);
+    --pu-color-inverse-shimmer-hi: rgba(255, 255, 255, 0.12);
+    --pu-color-on-accent: #ffffff;
+    --pu-color-surface-elevated: #ffffff;
+    --pu-color-accent: #3f6a00;
+    --pu-color-accent-fill: #c8f23d;
+    --pu-color-accent-fill-hover: #b9e62a;
+    --pu-color-bg: #e4e7de;
+    --pu-color-border: rgba(18, 19, 20, 0.07);
+    --pu-color-border-control: #7a7e78;
+    --pu-color-border-default: rgba(18, 19, 20, 0.1);
+    --pu-color-border-strong: rgba(18, 19, 20, 0.18);
+    --pu-color-card-border: #d9dcd2;
+    --pu-color-chart: #5e8c00;
+    --pu-color-gain: #284800;
+    --pu-color-gain-soft: rgba(40, 72, 0, 0.1);
+    --pu-color-inverse-gain: #c8f23d;
+    --pu-color-inverse-line: #2a2e33;
+    --pu-color-inverse-loss: #ff8a78;
+    --pu-color-inverse-muted: #a3a8ae;
+    --pu-color-inverse-nepse: #8ea8ff;
+    --pu-color-inverse-row: #1f2226;
+    --pu-color-inverse-warn: #f5b84b;
+    --pu-color-link: #3f6a00;
+    --pu-color-loss: #a3321f;
+    --pu-color-loss-soft: rgba(163, 50, 31, 0.1);
+    --pu-hue-green: var(--pu-color-gain);
+    --pu-hue-green-soft: var(--pu-color-gain-soft);
+    --pu-hue-red: var(--pu-color-loss);
+    --pu-hue-red-soft: var(--pu-color-loss-soft);
+    /* Heat scale: dark themes only (set below); initial leaves the heat colours on their light-theme mix. */
+    --pu-heat-gain-1: initial;
+    --pu-heat-gain-2: initial;
+    --pu-heat-gain-3: initial;
+    --pu-heat-gain-4: initial;
+    --pu-heat-loss-1: initial;
+    --pu-heat-loss-2: initial;
+    --pu-heat-loss-3: initial;
+    --pu-heat-loss-4: initial;
+    --pu-heat-band: initial;
+    --pu-heat-risk-1: initial;
+    --pu-heat-risk-3: initial;
+    --pu-heat-risk-4: initial;
+    --pu-heat-seg-opacity: initial;
+    --pu-color-on-accent-fill: #0d0e10;
+    --pu-color-on-loss: #ffffff;
+    --pu-color-scrim: rgba(17, 18, 20, 0.45);
+    --pu-color-series-10: #8a5a2b;
+    --pu-color-series-11: #a336b8;
+    --pu-color-series-12: #77700f;
+    --pu-color-series-3: #b07300;
+    --pu-color-series-4: #7e4fd6;
+    --pu-color-series-5: #0b7f75;
+    --pu-color-series-6: #b8326f;
+    --pu-color-series-7: #0a6fae;
+    --pu-color-series-8: #c2570c;
+    --pu-color-series-9: #2f8a4c;
+    --pu-color-series-nepse: #3552c8;
+    --pu-color-series-nepse-soft: rgba(53, 82, 200, 0.1);
+    --pu-color-shimmer-base: #dcdfd5;
+    --pu-color-shimmer-highlight: #eceee7;
+    --pu-color-surface: #f7f8f3;
+    --pu-color-surface-inverse: #17191c;
+    --pu-color-surface-solid: #f7f8f3;
+    --pu-color-surface-subtle: rgba(18, 19, 20, 0.04);
+    --pu-color-surface-tint: #eceee7;
+    --pu-color-tag-bg: #4a3a12;
+    --pu-color-tag-text: #fbe7c2;
+    --pu-color-text: #121314;
+    --pu-color-text-inverse: #f3f4f1;
+    --pu-color-text-muted: #4f5358;
+    --pu-color-text-tertiary: #585c61;
+    --pu-color-track: #dde0d6;
+    --pu-color-warn: #7e5200;
+    --pu-color-warn-accent: #d08a10;
+    --pu-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --pu-font-body: 'Geist', 'Mukta', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --pu-font-mono: 'Geist', 'Mukta', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --pu-font-code: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+    --pu-font-weight-regular: 400;
+    --pu-font-weight-medium: 500;
+    --pu-font-weight-semibold: 600;
+    --pu-font-weight-bold: 700;
+    --pu-line-height-tight: 1.2;
+    --pu-line-height-normal: 1.5;
+    --pu-font-numeric: tabular-nums;
+    --pu-tracking-display: -0.032em;
+    --pu-tracking-label: 0.11em;
+    --pu-nav-height: 72px;
+    --pu-content-default: 1440px;
+    --pu-font-display: 'Geist', 'Mukta', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --pu-motion-base: 220ms;
+    --pu-motion-fast: 140ms;
+    /* Radius scale, monotonic: 4 < 6 < 8 < 12 < 16 < 24 < full. Named by pixel size. */
+    --pu-radius-4: 4px;
+    --pu-radius-6: 6px;
+    --pu-radius-8: 8px;
+    --pu-radius-12: 12px;
+    --pu-radius-16: 16px;
+    --pu-radius-24: 24px;
+    --pu-radius-full: 9999px;
+    /* Semantic aliases: override these to retheme every card or control. */
+    --pu-radius-card: var(--pu-radius-24);
+    --pu-radius-control: var(--pu-radius-12);
+    /* DEPRECATED aliases, kept at their original values so consumer overrides and reads keep
+       working. Out of order by design (md = lg = 16px, xl = 2xl = 3xl = 8px). Components no
+       longer read them. Use the scale above. Removed in the next major. */
+    --pu-radius-sm: 0.5rem;
+    --pu-radius-md: 16px;
+    --pu-radius-lg: 16px;
+    --pu-radius-xl: 8px;
+    --pu-radius-2xl: 8px;
+    --pu-radius-3xl: 8px;
+    --pu-seg-thumb: #ffffff;
+    --pu-seg-thumb-shadow: 0 1px 2px rgba(18, 19, 20, 0.1);
+    --pu-shadow-lg: 0 24px 60px -16px rgba(17, 18, 20, 0.22), 0 0 0 1px rgba(17, 18, 20, 0.04);
+    --pu-shadow-sm: none;
+    --pu-shadow-md: none;
+    --pu-shadow-card: 0 1px 2px rgba(18, 19, 20, 0.05), 0 8px 24px -16px rgba(18, 19, 20, 0.18);
+    /* Spacing, a 4px grid. The number is the step (4px each); 0-5 is 2px. */
+    --pu-space-0-5: 0.125rem;
+    --pu-space-1: 0.25rem;
+    --pu-space-2: 0.5rem;
+    --pu-space-3: 0.75rem;
+    --pu-space-4: 1rem;
+    --pu-space-5: 1.25rem;
+    --pu-space-6: 1.5rem;
+    --pu-space-7: 1.75rem;
+    --pu-space-8: 2rem;
+    --pu-space-9: 2.25rem;
+    --pu-space-10: 2.5rem;
+    --pu-space-11: 2.75rem;
+    --pu-space-12: 3rem;
+    --pu-space-16: 4rem;
+    --pu-space-20: 5rem;
+    --pu-space-24: 6rem;
+    --pu-tap-min: 44px;
+    --pu-text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    --pu-text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+    --pu-text-sm: clamp(0.8125rem, 0.77rem + 0.22vw, 0.9375rem);
+    --pu-text-xl: clamp(1.3125rem, 1.05rem + 0.85vw, 1.75rem);
+    --pu-text-xs: clamp(0.6875rem, 0.65rem + 0.16vw, 0.75rem);
+  }
+
+  /* Density. Kept apart from the colour themes, so a nested data-theme does not reset it.
+     Visual sizes only: hit areas stay at least 24px (WCAG 2.5.8) and grow to
+     --pu-tap-min (44px) on coarse pointers. */
+  :root,
+  [data-pu-density='comfortable'] {
+    --pu-cell-x: 12px;
+    --pu-cell-y: 10px;
+    --pu-control-lg: 44px;
+    --pu-control-md: 36px;
+    --pu-control-sm: 32px;
+    --pu-row-lg: 72px;
+    --pu-row-min: 48px;
+  }
+
+  /* Writing direction as a number, for transforms that move along the line (1 or -1). */
+  :root,
+  [dir='ltr'] {
+    --pu-dir: 1;
+  }
+
+  [dir='rtl'] {
+    --pu-dir: -1;
+  }
+
+  [data-pu-density='compact'] {
+    --pu-cell-x: 8px;
+    --pu-cell-y: 5px;
+    --pu-control-lg: 36px;
+    --pu-control-md: 32px;
+    --pu-control-sm: 28px;
+    --pu-row-lg: 56px;
+    --pu-row-min: 36px;
+  }
+
+  [data-pu-density='spacious'] {
+    --pu-cell-x: 16px;
+    --pu-cell-y: 14px;
+    --pu-control-lg: 52px;
+    --pu-control-md: 44px;
+    --pu-control-sm: 36px;
+    --pu-row-lg: 80px;
+    --pu-row-min: 56px;
+  }
+
+  /* A finger needs the room: on touch screens compact fields keep the comfortable heights. */
+  @media (pointer: coarse) {
+    [data-pu-density='compact'] {
+      --pu-control-lg: 44px;
+      --pu-control-md: 36px;
+    }
+  }
+
+  [data-theme='dark'] {
+    color-scheme: dark;
+    --pu-color-btn-line: #6e7480;
+    --pu-color-chart-fill: rgba(200, 242, 61, 0.1);
+    --pu-color-focus-ring: #c8f23d;
+    --pu-color-info: #8fb8ff;
+    --pu-color-inverse-shimmer: rgba(18, 19, 20, 0.07);
+    --pu-color-inverse-shimmer-hi: rgba(18, 19, 20, 0.12);
+    --pu-color-on-accent: #0d0e10;
+    --pu-color-surface-elevated: #1f2226;
+    --pu-color-accent: #c8f23d;
+    --pu-color-accent-fill-hover: #d6ff5a;
+    --pu-color-bg: #0d0e10;
+    --pu-color-border: rgba(255, 255, 255, 0.07);
+    --pu-color-border-control: #6e7480;
+    --pu-color-border-default: rgba(255, 255, 255, 0.1);
+    --pu-color-border-strong: rgba(255, 255, 255, 0.18);
+    --pu-color-card-border: #24272b;
+    --pu-color-chart: #c8f23d;
+    --pu-color-gain: #c8f23d;
+    --pu-color-gain-soft: rgba(200, 242, 61, 0.12);
+    --pu-color-inverse-gain: #284800;
+    --pu-color-inverse-line: #dcded6;
+    --pu-color-inverse-loss: #a3321f;
+    --pu-color-inverse-muted: #4f5358;
+    --pu-color-inverse-nepse: #3552c8;
+    --pu-color-inverse-row: #ffffff;
+    --pu-color-inverse-warn: #7e5200;
+    --pu-color-link: #c8f23d;
+    --pu-color-loss: #ff8a78;
+    --pu-color-loss-soft: rgba(255, 122, 102, 0.14);
+    --pu-hue-green: var(--pu-color-gain);
+    --pu-hue-green-soft: var(--pu-color-gain-soft);
+    --pu-hue-red: var(--pu-color-loss);
+    --pu-hue-red-soft: var(--pu-color-loss-soft);
+    --pu-color-on-loss: #1c0806;
+    --pu-color-scrim: rgba(0, 0, 0, 0.6);
+    --pu-color-series-10: #d6a77a;
+    --pu-color-series-11: #e07cf0;
+    --pu-color-series-12: #e8dc6a;
+    --pu-color-series-3: #f5b84b;
+    --pu-color-series-4: #c9a7ff;
+    --pu-color-series-5: #3fd0c0;
+    --pu-color-series-6: #ff7eb6;
+    --pu-color-series-7: #5cc8ff;
+    --pu-color-series-8: #ff9a52;
+    --pu-color-series-9: #7ddc8f;
+    --pu-color-series-nepse: #8ea8ff;
+    --pu-color-series-nepse-soft: rgba(142, 168, 255, 0.14);
+    --pu-color-shimmer-base: rgba(255, 255, 255, 0.07);
+    --pu-color-shimmer-highlight: rgba(255, 255, 255, 0.12);
+    --pu-color-surface: #17191c;
+    --pu-color-surface-inverse: #f3f4ef;
+    --pu-color-surface-solid: #17191c;
+    --pu-color-surface-subtle: rgba(255, 255, 255, 0.04);
+    --pu-color-surface-tint: #1f2226;
+    --pu-color-tag-bg: #fbe7c2;
+    --pu-color-tag-text: #6b4600;
+    --pu-color-text: #f3f4f1;
+    --pu-color-text-inverse: #121314;
+    --pu-color-text-muted: #a3a8ae;
+    --pu-color-text-tertiary: #8a8f96;
+    --pu-color-track: #2a2e33;
+    --pu-color-warn: #f5b84b;
+    --pu-color-warn-accent: #f5b84b;
+    --pu-seg-thumb: #2e3237;
+    --pu-seg-thumb-shadow: none;
+    --pu-shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.1);
+    --pu-shadow-card: none;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      color-scheme: dark;
+      --pu-color-btn-line: #6e7480;
+      --pu-color-chart-fill: rgba(200, 242, 61, 0.1);
+      --pu-color-focus-ring: #c8f23d;
+      --pu-color-info: #8fb8ff;
+      --pu-color-inverse-shimmer: rgba(18, 19, 20, 0.07);
+      --pu-color-inverse-shimmer-hi: rgba(18, 19, 20, 0.12);
+      --pu-color-on-accent: #0d0e10;
+      --pu-color-surface-elevated: #1f2226;
+      --pu-color-accent: #c8f23d;
+      --pu-color-accent-fill-hover: #d6ff5a;
+      --pu-color-bg: #0d0e10;
+      --pu-color-border: rgba(255, 255, 255, 0.07);
+      --pu-color-border-control: #6e7480;
+      --pu-color-border-default: rgba(255, 255, 255, 0.1);
+      --pu-color-border-strong: rgba(255, 255, 255, 0.18);
+      --pu-color-card-border: #24272b;
+      --pu-color-chart: #c8f23d;
+      --pu-color-gain: #c8f23d;
+      --pu-color-gain-soft: rgba(200, 242, 61, 0.12);
+      --pu-color-inverse-gain: #284800;
+      --pu-color-inverse-line: #dcded6;
+      --pu-color-inverse-loss: #a3321f;
+      --pu-color-inverse-muted: #4f5358;
+      --pu-color-inverse-nepse: #3552c8;
+      --pu-color-inverse-row: #ffffff;
+      --pu-color-inverse-warn: #7e5200;
+      --pu-color-link: #c8f23d;
+      --pu-color-loss: #ff8a78;
+      --pu-color-loss-soft: rgba(255, 122, 102, 0.14);
+      --pu-hue-green: var(--pu-color-gain);
+      --pu-hue-green-soft: var(--pu-color-gain-soft);
+      --pu-hue-red: var(--pu-color-loss);
+      --pu-hue-red-soft: var(--pu-color-loss-soft);
+      --pu-color-on-loss: #1c0806;
+      --pu-color-scrim: rgba(0, 0, 0, 0.6);
+      --pu-color-series-10: #d6a77a;
+      --pu-color-series-11: #e07cf0;
+      --pu-color-series-12: #e8dc6a;
+      --pu-color-series-3: #f5b84b;
+      --pu-color-series-4: #c9a7ff;
+      --pu-color-series-5: #3fd0c0;
+      --pu-color-series-6: #ff7eb6;
+      --pu-color-series-7: #5cc8ff;
+      --pu-color-series-8: #ff9a52;
+      --pu-color-series-9: #7ddc8f;
+      --pu-color-series-nepse: #8ea8ff;
+      --pu-color-series-nepse-soft: rgba(142, 168, 255, 0.14);
+      --pu-color-shimmer-base: rgba(255, 255, 255, 0.07);
+      --pu-color-shimmer-highlight: rgba(255, 255, 255, 0.12);
+      --pu-color-surface: #17191c;
+      --pu-color-surface-inverse: #f3f4ef;
+      --pu-color-surface-solid: #17191c;
+      --pu-color-surface-subtle: rgba(255, 255, 255, 0.04);
+      --pu-color-surface-tint: #1f2226;
+      --pu-color-tag-bg: #fbe7c2;
+      --pu-color-tag-text: #6b4600;
+      --pu-color-text: #f3f4f1;
+      --pu-color-text-inverse: #121314;
+      --pu-color-text-muted: #a3a8ae;
+      --pu-color-text-tertiary: #8a8f96;
+      --pu-color-track: #2a2e33;
+      --pu-color-warn: #f5b84b;
+      --pu-color-warn-accent: #f5b84b;
+      --pu-seg-thumb: #2e3237;
+      --pu-seg-thumb-shadow: none;
+      --pu-shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.1);
+      --pu-shadow-card: none;
+    }
+  }
+
+  /* Dark-theme heat scale (MarketHeatmap, MonthGrid, ReturnsHeatTable, RiskMeter, the PerformanceChart drawdown band): a
+     diverging scale from a neutral grey (--pu-color-surface-tint) out to a clear green and a clear red, derived from the
+     gain and loss hues in OKLCH (fixed lightness per step, chroma rising to the extremes) so mid steps stay green and red
+     instead of olive and brown. --pu-color-text on every step is checked at 4.5:1 by scripts/check-contrast.mjs. */
+  :root[data-theme='dark'],
+  [data-theme='dark'] {
+    --pu-hue-green-heat-1: #263918;
+    --pu-hue-green-heat-2: #2d500f;
+    --pu-hue-green-heat-3: #336800;
+    --pu-hue-green-heat-4: #327a00;
+    --pu-hue-red-heat-1: #442725;
+    --pu-hue-red-heat-2: #632d29;
+    --pu-hue-red-heat-3: #84302c;
+    --pu-hue-red-heat-4: #9e312d;
+    --pu-heat-gain-1: var(--pu-hue-green-heat-1);
+    --pu-heat-gain-2: var(--pu-hue-green-heat-2);
+    --pu-heat-gain-3: var(--pu-hue-green-heat-3);
+    --pu-heat-gain-4: var(--pu-hue-green-heat-4);
+    --pu-heat-loss-1: var(--pu-hue-red-heat-1);
+    --pu-heat-loss-2: var(--pu-hue-red-heat-2);
+    --pu-heat-loss-3: var(--pu-hue-red-heat-3);
+    --pu-heat-loss-4: var(--pu-hue-red-heat-4);
+    --pu-heat-band: rgba(190, 56, 50, 0.45);
+    --pu-heat-risk-1: #e0d945;
+    --pu-heat-risk-3: #fba265;
+    --pu-heat-risk-4: #fd9471;
+    --pu-heat-seg-opacity: 0.8;
+  }
+  @media (prefers-color-scheme: dark) and (not (prefers-contrast: more)) {
+    :root:not([data-theme]) {
+      --pu-hue-green-heat-1: #263918;
+      --pu-hue-green-heat-2: #2d500f;
+      --pu-hue-green-heat-3: #336800;
+      --pu-hue-green-heat-4: #327a00;
+      --pu-hue-red-heat-1: #442725;
+      --pu-hue-red-heat-2: #632d29;
+      --pu-hue-red-heat-3: #84302c;
+      --pu-hue-red-heat-4: #9e312d;
+      --pu-heat-gain-1: var(--pu-hue-green-heat-1);
+      --pu-heat-gain-2: var(--pu-hue-green-heat-2);
+      --pu-heat-gain-3: var(--pu-hue-green-heat-3);
+      --pu-heat-gain-4: var(--pu-hue-green-heat-4);
+      --pu-heat-loss-1: var(--pu-hue-red-heat-1);
+      --pu-heat-loss-2: var(--pu-hue-red-heat-2);
+      --pu-heat-loss-3: var(--pu-hue-red-heat-3);
+      --pu-heat-loss-4: var(--pu-hue-red-heat-4);
+      --pu-heat-band: rgba(190, 56, 50, 0.45);
+      --pu-heat-risk-1: #e0d945;
+      --pu-heat-risk-3: #fba265;
+      --pu-heat-risk-4: #fd9471;
+      --pu-heat-seg-opacity: 0.8;
+    }
+  }
+
+  /* One convention for gain and loss: the theme (createTheme({ finance })) sets --pu-color-gain and --pu-color-loss, and
+     components read only those. A component's own `convention` prop is an absolute per-instance override: it re-points
+     gain and loss at the fixed green and red hues, so it can never swap a second time on top of the theme. */
+  [data-convention='green-up'] {
+    --pu-color-gain: var(--pu-hue-green);
+    --pu-color-gain-soft: var(--pu-hue-green-soft);
+    --pu-color-loss: var(--pu-hue-red);
+    --pu-color-loss-soft: var(--pu-hue-red-soft);
+    --pu-heat-gain-1: var(--pu-hue-green-heat-1);
+    --pu-heat-gain-2: var(--pu-hue-green-heat-2);
+    --pu-heat-gain-3: var(--pu-hue-green-heat-3);
+    --pu-heat-gain-4: var(--pu-hue-green-heat-4);
+    --pu-heat-loss-1: var(--pu-hue-red-heat-1);
+    --pu-heat-loss-2: var(--pu-hue-red-heat-2);
+    --pu-heat-loss-3: var(--pu-hue-red-heat-3);
+    --pu-heat-loss-4: var(--pu-hue-red-heat-4);
+  }
+  [data-convention='red-up'] {
+    --pu-color-gain: var(--pu-hue-red);
+    --pu-color-gain-soft: var(--pu-hue-red-soft);
+    --pu-color-loss: var(--pu-hue-green);
+    --pu-color-loss-soft: var(--pu-hue-green-soft);
+    --pu-heat-gain-1: var(--pu-hue-red-heat-1);
+    --pu-heat-gain-2: var(--pu-hue-red-heat-2);
+    --pu-heat-gain-3: var(--pu-hue-red-heat-3);
+    --pu-heat-gain-4: var(--pu-hue-red-heat-4);
+    --pu-heat-loss-1: var(--pu-hue-green-heat-1);
+    --pu-heat-loss-2: var(--pu-hue-green-heat-2);
+    --pu-heat-loss-3: var(--pu-hue-green-heat-3);
+    --pu-heat-loss-4: var(--pu-hue-green-heat-4);
+  }
+}

@@ -1,0 +1,129 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+@layer punji.components {
+  .pu-shell { color: var(--pu-color-text); background: var(--pu-color-bg); min-height: 100vh; font-family: var(--pu-font-body); }
+  .pu-shell-header, .pu-shell-footer { padding: calc(var(--pu-space-3) * 2); border-bottom: 1px solid var(--pu-color-border-strong); }
+  .pu-shell-header { display: flex; align-items: center; justify-content: space-between; gap: var(--pu-space-4); flex-wrap: wrap; }
+  .pu-shell-actions { display: flex; gap: var(--pu-space-3); flex-wrap: wrap; }
+  .pu-shell-body { display: grid; grid-template-columns: 200px minmax(0, 1fr); }
+  .pu-shell-nav { display: flex; flex-direction: column; gap: var(--pu-space-2); padding: var(--pu-space-4); }
+  .pu-shell-nav a { color: var(--pu-color-text-muted); padding: var(--pu-space-3); border-radius: var(--pu-radius-control); text-decoration: none; }
+  .pu-shell-nav a[aria-current='page'] { color: var(--pu-color-text); background: var(--pu-color-surface); font-weight: 600; }
+  .pu-shell-main { min-width: 0; padding: calc(var(--pu-space-3) * 2); display: grid; align-content: start; gap: calc(var(--pu-space-3) * 2); }
+  .pu-shell-footer { color: var(--pu-color-text-muted); }
+  .pu-skip { position: fixed; top: -100px; inset-inline-start: var(--pu-space-4); z-index: var(--pu-z-skip-link); padding: var(--pu-space-3); background: var(--pu-color-surface); color: var(--pu-color-text); }
+  .pu-skip:focus { top: var(--pu-space-4); }
+  .pu-chart { margin: 0; padding: calc(var(--pu-space-1) * 5); border-radius: var(--pu-radius-card); background: var(--pu-color-surface); }
+  .pu-chart figcaption { margin-bottom: var(--pu-space-2); }
+  .pu-chart svg { display: block; width: 100%; height: auto; max-height: 260px; color: var(--pu-color-accent); fill: currentColor; }
+  .pu-chart svg path { vector-effect: non-scaling-stroke; }
+  .pu-chart-plot { position: relative; border-radius: var(--pu-radius-control); }
+  .pu-chart-plot:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px; }
+  .pu-chart-cursor { stroke: var(--pu-color-text-muted); stroke-width: 1; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
+  .pu-chart-read { position: absolute; top: 0; inset-inline-start: 0; max-width: 100%; padding: 2px 8px; border: 1px solid var(--pu-color-border-default); border-radius: var(--pu-radius-8); background: var(--pu-color-surface); color: var(--pu-color-text); font-size: var(--pu-text-sm); font-variant-numeric: var(--pu-font-numeric); pointer-events: none; }
+  .pu-chart-range { gap: var(--pu-space-3); margin-bottom: var(--pu-space-1); }
+  @media (max-width: 520px) { .pu-chart svg { height: 180px; max-height: none; } }
+  .pu-chart-range { display: flex; justify-content: space-between; color: var(--pu-color-text-muted); font-variant-numeric: var(--pu-font-numeric); }
+  .pu-chart summary { cursor: pointer; min-height: var(--pu-control-lg); display: list-item; align-content: center; }
+  .pu-chart table { width: 100%; text-align: start; }
+  .pu-chart td { text-align: end; font-variant-numeric: var(--pu-font-numeric); }
+  .pu-orderbook .kit-tablebox { background: linear-gradient(to right, var(--pu-color-surface) 30%, transparent) left center / 28px 100% no-repeat local, linear-gradient(to left, var(--pu-color-surface) 30%, transparent) right center / 28px 100% no-repeat local, linear-gradient(to right, var(--pu-color-border-strong), transparent) left center / 12px 100% no-repeat scroll, linear-gradient(to left, var(--pu-color-border-strong), transparent) right center / 12px 100% no-repeat scroll, var(--pu-color-surface); }
+  .pu-orderbook .kit-table thead th { background: transparent; }
+  @media (max-width: 480px) {
+    .pu-orderbook .kit-table { font-size: var(--pu-text-xs); }
+    .pu-orderbook .kit-table :is(th, td) { padding: 10px 8px; }
+    .pu-orderbook .kit-table thead th { white-space: normal; }
+  }
+  @media (max-width: 760px) {
+    .pu-shell-body { grid-template-columns: minmax(0, 1fr); }
+    .pu-shell-nav { flex-direction: row; flex-wrap: wrap; }
+    .pu-shell-main { padding: var(--pu-space-3); }
+  }
+
+  /* The same stacked card layout, driven by the table's own width (a narrow card or sidebar on any screen), as on a phone. */
+  .pu-fin { container: pu-fin / inline-size; min-width: 0 }
+  @container pu-fin (max-width: 639px) {
+    .pu-fin .kit-tablebox.stack { overflow: visible }
+    .pu-fin .kit-tablebox.stack .kit-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+    /* On phones, keep the record identity and headline figure together;
+       secondary figures use their own short, visible column labels. */
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr {
+      display: grid;
+      /* The headline figure's column grows to fit an amount that never wraps (the same layout whenever it already fits). */
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(min-content, 1fr);
+      align-items: start;
+      gap: 10px 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--pu-color-border);
+    }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr:last-child { border-bottom: 0 }
+    .pu-fin .kit-tablebox.stack:not(.bare, .dense) .kit-table tbody tr { padding-inline: 12px }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr {
+      display: grid;
+      /* The headline figure's column grows to fit an amount that never wraps (the same layout whenever it already fits). */
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(min-content, 1fr);
+      align-items: start;
+      gap: 10px 12px;
+      padding: 12px 0;
+      border-top: 1px solid var(--pu-color-border-control);
+      background: var(--pu-color-surface-subtle);
+    }
+    .pu-fin .kit-tablebox.stack:not(.bare, .dense) .kit-table tfoot tr { padding-inline: 12px; border-radius: 0 0 var(--pu-radius-8) var(--pu-radius-8) }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr > * { min-width: 0; padding: 0; border: 0; background: transparent; white-space: normal }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr > th { grid-column: 1 / 4 }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr > th + td { grid-column: 4; text-align: end; white-space: nowrap }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr > th + td ~ td { font-size: 13px; text-align: start }
+    .pu-fin .kit-tablebox.stack .kit-table tfoot tr > th + td ~ td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--pu-color-text-muted); font-size: 11px; font-weight: 400; line-height: 14px }
+    .pu-fin .kit-tablebox.stack:not(.bare, .dense) .kit-table tbody tr { padding-inline: 12px }
+    .pu-fin .kit-tablebox.stack.selection:not(.bare, .dense) .kit-table tbody tr { padding-inline-start: 40px }
+    .pu-fin .kit-tablebox.stack.selection:not(.bare, .dense) .kit-table tbody tr > .kit-table-selection-cell { inset-inline-start: 12px }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > * { min-width: 0; padding: 0; border: 0; white-space: normal }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > th { grid-column: 1 / 4 }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > th + td { grid-column: 4; text-align: end; white-space: nowrap }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > th + td ~ td { font-size: 13px; text-align: start }
+    /* A text headline cell (a company name, not a figure) wraps in its track instead of pushing the card wider. */
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > th + td:not(.num) { white-space: normal; overflow-wrap: anywhere }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > th + td ~ td::before {
+      content: attr(data-label);
+      display: block;
+      margin-bottom: 2px;
+      color: var(--pu-color-text-muted);
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 14px;
+    }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr:hover { background: transparent }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr:has(> .kit-table-empty) { display: block; padding: 0 }
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr > .kit-table-empty { display: block; height: auto; padding: 28px 12px }
+    .pu-fin .kit-tablebox.stack.selection .kit-table tbody tr { position: relative; padding-inline-start: 28px }
+    .pu-fin .kit-tablebox.stack.selection .kit-table tbody tr > .kit-table-selection-cell { position: absolute; top: 12px; inset-inline-start: 0; width: 24px; min-width: 24px; padding: 0 }
+    .pu-fin .kit-tablebox.stack.selection .kit-table thead .kit-table-selection-cell > input { display: none }
+    /* Group heads and the totals row (as in table.css): one flexible line, the name then the figures at the end,
+       wrapping rather than widening the card; empty cells fold away; the reconciliation badge drops below the total. */
+    .pu-fin .kit-tablebox.stack .kit-table tbody tr.kit-table-group-head { background: var(--pu-color-surface-subtle) }
+    .pu-fin .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px }
+    .pu-fin .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) > th { flex: 1 1 auto; min-width: 0 }
+    .pu-fin .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) > td { flex: 0 1 auto; min-width: 0; max-width: 100%; margin-inline-start: auto; font-size: inherit; text-align: end; overflow-wrap: anywhere }
+    .pu-fin .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) > td:empty { display: none }
+    .pu-fin .kit-tablebox.stack .kit-table .kit-table-total > td:has(.kit-recon) { flex-basis: 100% }
+    .pu-fin .kit-tablebox.stack .kit-table .kit-recon { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 4px 0 0 auto; white-space: normal; text-align: start }
+    .pu-fin .kit-table-mobile-select { display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-bottom: 1px solid var(--pu-color-border); color: var(--pu-color-text-muted); font-size: var(--pu-text-sm) }
+    .pu-fin .kit-table-mobile-select label { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; cursor: pointer }
+    .pu-fin .kit-table-mobile-select input { appearance: none; -webkit-appearance: none; display: grid; width: 18px; height: 18px; margin: 0; place-content: center; border: 1.5px solid var(--pu-color-border-control); border-radius: 5px; background: var(--pu-color-surface); cursor: pointer }
+    .pu-fin .kit-table-mobile-select input::after { content: ''; width: 9px; height: 5px; margin-top: -2px; border: solid var(--pu-color-on-accent-fill); border-width: 0 0 2px 2px; transform: rotate(-45deg) scale(0) }
+    .pu-fin .kit-table-mobile-select input:checked, .pu-fin .kit-table-mobile-select input:indeterminate { background: var(--pu-color-accent-fill); border-color: var(--pu-color-accent-fill) }
+    .pu-fin .kit-table-mobile-select input:checked::after { transform: rotate(-45deg) scale(1) }
+    .pu-fin .kit-table-mobile-select input:indeterminate::after { width: 8px; height: 0; margin: 0; border-width: 2px 0 0; transform: none }
+    .pu-fin .kit-table-mobile-select input:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  }
+}

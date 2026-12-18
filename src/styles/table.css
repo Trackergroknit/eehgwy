@@ -1,0 +1,177 @@
+/* Punji UI styles.
+   Styles for table. Needs tokens.css and base.css (styles.css has everything). */
+@layer punji.components {
+  .kit-tablebox { overflow-x: auto; background: var(--pu-color-surface); border: 1px solid var(--pu-color-card-border); border-radius: var(--pu-radius-8) }
+  .kit-table { width: 100%; border-collapse: collapse; font-size: var(--pu-text-sm) }
+  .kit-table caption { text-align: start }
+  .kit-table th, .kit-table td { padding: var(--pu-cell-y) var(--pu-cell-x); text-align: start; vertical-align: middle; border-bottom: 1px solid var(--pu-color-border); white-space: nowrap }
+  .kit-table tbody tr:last-child > * { border-bottom: 0 }
+  .kit-tablebox.dense { border: 0; border-radius: 0; background: transparent }
+  .kit-tablebox.dense .kit-table { font-size: 13px }
+  .kit-tablebox.dense .kit-table :is(th, td) { padding: 8px 6px }
+  .kit-tablebox.dense .kit-table :is(th, td):first-child { padding-inline-start: 0 }
+  .kit-tablebox.dense .kit-table :is(th, td):last-child { padding-inline-end: 0 }
+  .kit-tablebox.dense .kit-table tbody th { white-space: normal; font-weight: 400; min-width: 8em }
+  .kit-tablebox.dense .kit-table thead th { background: transparent }
+  .kit-table thead th { position: sticky; top: 0; background: var(--pu-color-surface-solid); font: 600 var(--pu-text-xs) / 1.2 var(--pu-font-body); color: var(--pu-color-text-muted) }
+  .kit-table thead th button { appearance: none; border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; min-height: 24px }
+  .kit-table thead th[aria-sort] button { color: var(--pu-color-text) }
+  .kit-table .num { text-align: end; font-variant-numeric: var(--pu-font-numeric) }
+  .kit-table .sym { flex-shrink: 0 }
+  .kit-table .sym a, .kit-table .sym b { font-weight: 700; color: var(--pu-color-text) }
+  .kit-table .sym a:hover { color: var(--pu-color-link) }
+  .kit-table .sub { display: block; font-weight: 400; font-size: var(--pu-text-xs); color: var(--pu-color-text-muted); max-width: 14rem; overflow: hidden; text-overflow: ellipsis }
+  .kit-table tbody tr:hover { background: var(--pu-color-surface-subtle) }
+  .kit-table tfoot :is(th, td) { border-top: 1px solid var(--pu-color-border-control); border-bottom: 0; background: var(--pu-color-surface-subtle); font-weight: 600 }
+  /* Grouped rows: each group is its own tbody, headed by a row with a disclosure button and its subtotals. */
+  .kit-table tbody.kit-table-group:not(:last-of-type) tr:last-child > * { border-bottom: 1px solid var(--pu-color-border) }
+  .kit-table .kit-table-group-head > * { background: var(--pu-color-surface-subtle); font-weight: 600 }
+  .kit-table .kit-table-group-head button { display: inline-flex; align-items: center; gap: 8px; min-height: 24px; padding: 0; border: 0; background: none; color: var(--pu-color-text); font: inherit; cursor: pointer; text-align: start }
+  .kit-table .kit-table-group-head button:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px; border-radius: 2px }
+  .kit-table-group-i { flex: none; width: 6px; height: 6px; margin-inline: 2px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) translate(-1px, -1px); transition: transform var(--pu-motion-fast) var(--pu-ease-out) }
+  [aria-expanded='false'] > .kit-table-group-i { transform: rotate(-45deg) }
+  [dir='rtl'] [aria-expanded='false'] > .kit-table-group-i { transform: rotate(135deg) }
+  .kit-table-group-count { color: var(--pu-color-text-muted); font-weight: 400; font-size: var(--pu-text-xs) }
+  /* Reconciliation: a word and an icon, never colour alone. */
+  .kit-recon { display: inline-flex; align-items: center; gap: 4px; margin-inline-start: 8px; padding: 1px 6px; border-radius: var(--pu-radius-8); font-size: var(--pu-text-xs); font-weight: 600; white-space: nowrap }
+  .kit-recon.ok { background: var(--pu-color-surface-tint); color: var(--pu-color-text) }
+  .kit-recon.mismatch { border: 1px solid var(--pu-color-border-control); color: var(--pu-color-text) }
+  .kit-recon-expected { font-weight: 400; color: var(--pu-color-text-muted) }
+  @media (prefers-reduced-motion: reduce) { .kit-table-group-i { transition: none } }
+  .kit-tablebox.bare { border: 0; border-radius: 0; background: transparent }
+  /* A bare table sits on its container's background: its head row must not paint a different surface (it showed as
+     a white strip on tinted cards and stages). Only a bare table that scrolls under a sticky head needs a solid fill. */
+  .kit-tablebox.bare .kit-table thead th { background: transparent }
+  .kit-tablebox.bare.page-sticky .kit-table thead th { background: var(--pu-color-bg) }
+  .kit-sort-i { display: inline-block; width: 1ch; margin-inline-start: 2px }
+  .kit-tablebox.page-sticky { overflow: auto }
+  @media (max-width: 759px) { .kit-table .wide { display: none } }
+  @media (min-width: 760px) and (max-width: 1255px) { .kit-table .hide-1256 { display: none } }
+  @media (min-width: 760px) and (max-width: 1023px) { .kit-table .hide-1024 { display: none } }
+  @media (min-width: 1256px) {
+    .kit-tablebox.page-sticky { overflow: visible }
+    .kit-tablebox.page-sticky .kit-table thead th { top: var(--kit-table-top, 0px); z-index: 2 }
+  }
+  @media (max-width: 639px) {
+    .kit-tablebox.stack { overflow: visible }
+    .kit-tablebox.stack .kit-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+    /* On phones, keep the record identity and headline figure together;
+       secondary figures use their own short, visible column labels. */
+    .kit-tablebox.stack .kit-table tbody tr {
+      display: grid;
+      /* The headline figure's column grows to fit an amount that never wraps (the same layout whenever it already fits). */
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(min-content, 1fr);
+      align-items: start;
+      gap: 10px 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--pu-color-border);
+    }
+    .kit-tablebox.stack .kit-table tbody tr:last-child { border-bottom: 0 }
+    .kit-tablebox.stack .kit-table tfoot tr {
+      display: grid;
+      /* The headline figure's column grows to fit an amount that never wraps (the same layout whenever it already fits). */
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(min-content, 1fr);
+      align-items: start;
+      gap: 10px 12px;
+      padding: 12px 0;
+      border-top: 1px solid var(--pu-color-border-control);
+      background: var(--pu-color-surface-subtle);
+    }
+    .kit-tablebox.stack:not(.bare, .dense) .kit-table tfoot tr { padding-inline: 12px; border-radius: 0 0 var(--pu-radius-8) var(--pu-radius-8) }
+    .kit-tablebox.stack .kit-table tfoot tr > * { min-width: 0; padding: 0; border: 0; background: transparent; white-space: normal }
+    .kit-tablebox.stack .kit-table tfoot tr > th { grid-column: 1 / 4 }
+    .kit-tablebox.stack .kit-table tfoot tr > th + td { grid-column: 4; text-align: end; white-space: nowrap }
+    .kit-tablebox.stack .kit-table tfoot tr > th + td ~ td { font-size: 13px; text-align: start }
+    .kit-tablebox.stack .kit-table tfoot tr > th + td ~ td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--pu-color-text-muted); font-size: 11px; font-weight: 400; line-height: 14px }
+    /* A boxed table's stacked rows keep the box's edge off their text (a bare or dense table sits in a card that pads it). */
+    .kit-tablebox.stack:not(.bare, .dense) .kit-table tbody tr { padding-inline: 12px }
+    .kit-tablebox.stack.selection:not(.bare, .dense) .kit-table tbody tr { padding-inline-start: 40px }
+    .kit-tablebox.stack.selection:not(.bare, .dense) .kit-table tbody tr > .kit-table-selection-cell { inset-inline-start: 12px }
+    .kit-tablebox.stack .kit-table tbody tr > * { min-width: 0; padding: 0; border: 0; white-space: normal }
+    .kit-tablebox.stack .kit-table tbody tr > th { grid-column: 1 / 4 }
+    .kit-tablebox.stack .kit-table tbody tr > th + td { grid-column: 4; text-align: end; white-space: nowrap }
+    .kit-tablebox.stack .kit-table tbody tr > th + td ~ td { font-size: 13px; text-align: start }
+    .kit-tablebox.stack .kit-table tbody tr > th + td ~ td::before {
+      content: attr(data-label);
+      display: block;
+      margin-bottom: 2px;
+      color: var(--pu-color-text-muted);
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 14px;
+    }
+    .kit-tablebox.stack .kit-table tbody tr:hover { background: transparent }
+    /* A group head is one line: its name, then its labelled subtotals; empty cells fold away. */
+    .kit-tablebox.stack .kit-table tbody tr.kit-table-group-head { background: var(--pu-color-surface-subtle) }
+    .kit-tablebox.stack .kit-table tbody tr.kit-table-group-head > * { background: transparent }
+    .kit-tablebox.stack .kit-table :is(.kit-table-group-head, .kit-table-total) > td:empty { display: none }
+    /* Group heads and the totals row wrap as one flexible line (name, then figures at the end) instead of the
+       four fixed figure columns, so a long subtotal moves to the next line rather than widening the row. */
+    .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px }
+    .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) > th { flex: 1 1 auto; min-width: 0 }
+    .kit-tablebox.stack .kit-table tr:is(.kit-table-group-head, .kit-table-total) > td { flex: 0 1 auto; min-width: 0; max-width: 100%; margin-inline-start: auto; font-size: inherit; text-align: end; overflow-wrap: anywhere }
+    /* The reconciliation badge drops below the total and wraps inside the row. */
+    .kit-tablebox.stack .kit-table .kit-table-total > td:has(.kit-recon) { flex-basis: 100% }
+    .kit-tablebox.stack .kit-table .kit-recon { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 4px 0 0 auto; white-space: normal; text-align: start }
+    /* The loading and empty rows are one cell across the table, not a card of figures. */
+    .kit-tablebox.stack .kit-table tbody tr:has(> .kit-table-empty) { display: block; padding: 0 }
+    .kit-tablebox.stack .kit-table tbody tr > .kit-table-empty { display: block; height: auto; padding: 28px 12px }
+    .kit-tablebox.stack.selection .kit-table tbody tr { position: relative; padding-inline-start: 28px }
+    .kit-tablebox.stack.selection .kit-table tbody tr > .kit-table-selection-cell { position: absolute; top: 12px; inset-inline-start: 0; width: 24px; min-width: 24px; padding: 0 }
+  }
+  .kit-tablebox { position: relative }
+  .kit-table-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px }
+  .kit-table-search { position: relative; width: min(100%, 360px) }
+  .kit-table-search > svg { position: absolute; top: 50%; inset-inline-start: 12px; width: 16px; height: 16px; transform: translateY(-50%); fill: none; stroke: var(--pu-color-text-muted); stroke-width: 1.6; pointer-events: none }
+  .kit-table-search > input { box-sizing: border-box; width: 100%; min-height: 40px; padding-block: 8px; padding-inline: 36px 40px; border: 1px solid var(--pu-color-border-control); border-radius: var(--pu-radius-control); background: var(--pu-color-surface); color: var(--pu-color-text); font: 500 var(--pu-text-sm) / 1.3 var(--pu-font-body) }
+  .kit-table-search > input::placeholder { color: var(--pu-color-text-muted); opacity: 1 }
+  .kit-table-search > input::-webkit-search-cancel-button { display: none }
+  .kit-table-search > input:focus-visible, .kit-table-pages > button:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  .kit-table-search > button { position: absolute; top: 50%; inset-inline-end: 5px; display: grid; width: 30px; height: 30px; place-items: center; transform: translateY(-50%); border: 0; border-radius: var(--pu-radius-8); background: transparent; color: var(--pu-color-text-muted); cursor: pointer; font: 500 20px / 1 var(--pu-font-body) }
+  .kit-table-search > button:hover { background: var(--pu-color-surface-subtle); color: var(--pu-color-text) }
+  .kit-table-empty { height: 88px; text-align: center !important; color: var(--pu-color-text-muted) }
+  .kit-table-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: var(--pu-color-text-muted); font-size: var(--pu-text-sm) }
+  .kit-table-pages { display: flex; align-items: center; gap: 8px }
+  .kit-table-pages > span { min-width: 6.5em; text-align: center; color: var(--pu-color-text) }
+  .kit-table-pages > button { min-height: 36px; padding: 6px 12px; border: 1px solid var(--pu-color-border-control); border-radius: var(--pu-radius-control); background: var(--pu-color-surface); color: var(--pu-color-text); cursor: pointer; font: 600 var(--pu-text-sm) / 1.2 var(--pu-font-body) }
+  .kit-table-pages > button:hover:not(:disabled) { background: var(--pu-color-surface-subtle) }
+  .kit-table-pages > button:disabled { cursor: not-allowed; opacity: 0.48 }
+  .kit-table-selection-cell { width: 40px; min-width: 40px; box-sizing: border-box; text-align: center !important }
+  .kit-table-selection-cell > input { appearance: none; -webkit-appearance: none; display: inline-grid; width: 18px; height: 18px; margin: 0; place-content: center; vertical-align: middle; border: 1.5px solid var(--pu-color-border-control); border-radius: 5px; background: var(--pu-color-surface); cursor: pointer }
+  .kit-table-selection-cell > input::after { content: ''; width: 9px; height: 5px; margin-top: -2px; border: solid var(--pu-color-on-accent-fill); border-width: 0 0 2px 2px; transform: rotate(-45deg) scale(0); transition: transform var(--pu-motion-fast) var(--pu-ease-out) }
+  .kit-table-selection-cell > input:checked { background: var(--pu-color-accent-fill); border-color: var(--pu-color-accent-fill) }
+  .kit-table-selection-cell > input:checked::after { transform: rotate(-45deg) scale(1) }
+  .kit-table-selection-cell > input:indeterminate { background: var(--pu-color-accent-fill); border-color: var(--pu-color-accent-fill) }
+  .kit-table-selection-cell > input:indeterminate::after { width: 8px; height: 0; margin: 0; border-width: 2px 0 0; transform: none }
+  .kit-table-selection-cell > input:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  .kit-table-selection-cell > input:disabled { cursor: not-allowed; opacity: .48 }
+  .kit-table-selection-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 40px; padding: 4px 12px; border-bottom: 1px solid var(--pu-color-border); color: var(--pu-color-text); font-size: var(--pu-text-sm); font-weight: 600 }
+  .kit-table-selection-summary button { min-height: 32px; padding: 4px 8px; border: 0; border-radius: var(--pu-radius-8); background: transparent; color: var(--pu-color-link); cursor: pointer; font: inherit }
+  .kit-table-selection-summary button:hover { background: var(--pu-color-surface-subtle) }
+  .kit-table-selection-summary button:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  .kit-table-mobile-select { display: none }
+  @media (max-width: 639px) {
+    .kit-table-footer { align-items: flex-start; flex-direction: column; gap: 8px }
+    .kit-table-pages { width: 100%; justify-content: space-between }
+    .kit-tablebox.stack.selection .kit-table thead .kit-table-selection-cell > input { display: none }
+    .kit-table-mobile-select { display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-bottom: 1px solid var(--pu-color-border); color: var(--pu-color-text-muted); font-size: var(--pu-text-sm) }
+    .kit-table-mobile-select label { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; cursor: pointer }
+    .kit-table-mobile-select input { appearance: none; -webkit-appearance: none; display: grid; width: 18px; height: 18px; margin: 0; place-content: center; border: 1.5px solid var(--pu-color-border-control); border-radius: 5px; background: var(--pu-color-surface); cursor: pointer }
+    .kit-table-mobile-select input::after { content: ''; width: 9px; height: 5px; margin-top: -2px; border: solid var(--pu-color-on-accent-fill); border-width: 0 0 2px 2px; transform: rotate(-45deg) scale(0) }
+    .kit-table-mobile-select input:checked, .kit-table-mobile-select input:indeterminate { background: var(--pu-color-accent-fill); border-color: var(--pu-color-accent-fill) }
+    .kit-table-mobile-select input:checked::after { transform: rotate(-45deg) scale(1) }
+    .kit-table-mobile-select input:indeterminate::after { width: 8px; height: 0; margin: 0; border-width: 2px 0 0; transform: none }
+    .kit-table-mobile-select input:focus-visible { outline: 2px solid var(--pu-color-focus-ring); outline-offset: 2px }
+  }
+}

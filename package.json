@@ -1,0 +1,1411 @@
+{
+  "name": "@punji/ui",
+  "version": "0.5.1",
+  "description": "Finance-first React design system: exact bigint money, stock-market tables, ledgers and Nepal-first locale (NPR, BS calendar), any currency.",
+  "license": "MIT",
+  "author": "Punji",
+  "homepage": "https://design.punji.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/20was/punji-ui.git"
+  },
+  "bugs": "https://github.com/20was/punji-ui/issues",
+  "keywords": [
+    "react",
+    "design-system",
+    "ui",
+    "components",
+    "accessibility",
+    "css-variables",
+    "dark-mode",
+    "devanagari",
+    "nepali",
+    "finance",
+    "fintech",
+    "financial",
+    "stock-market",
+    "trading",
+    "nepse",
+    "nepal",
+    "portfolio",
+    "accounting",
+    "ledger",
+    "money",
+    "currency",
+    "invoice",
+    "banking",
+    "bikram-sambat",
+    "data-table",
+    "charts"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./avatar": {
+      "types": "./dist/avatar/Avatar.d.ts",
+      "default": "./dist/avatar/Avatar.js"
+    },
+    "./button": {
+      "types": "./dist/button/Button.d.ts",
+      "default": "./dist/button/Button.js"
+    },
+    "./card": {
+      "types": "./dist/card/Card.d.ts",
+      "default": "./dist/card/Card.js"
+    },
+    "./checkbox": {
+      "types": "./dist/checkbox/Checkbox.d.ts",
+      "default": "./dist/checkbox/Checkbox.js"
+    },
+    "./choice-group": {
+      "types": "./dist/choice-group/ChoiceGroup.d.ts",
+      "default": "./dist/choice-group/ChoiceGroup.js"
+    },
+    "./command-palette": {
+      "types": "./dist/command-palette/CommandPalette.d.ts",
+      "default": "./dist/command-palette/CommandPalette.js"
+    },
+    "./company-search": {
+      "types": "./dist/company-search/CompanySearch.d.ts",
+      "default": "./dist/company-search/CompanySearch.js"
+    },
+    "./controls": {
+      "types": "./dist/controls/Controls.d.ts",
+      "default": "./dist/controls/Controls.js"
+    },
+    "./dialog": {
+      "types": "./dist/dialog/Dialog.d.ts",
+      "default": "./dist/dialog/Dialog.js"
+    },
+    "./drawer": {
+      "types": "./dist/drawer/Drawer.d.ts",
+      "default": "./dist/drawer/Drawer.js"
+    },
+    "./drawer-screen": {
+      "types": "./dist/drawer-screen/DrawerScreen.d.ts",
+      "default": "./dist/drawer-screen/DrawerScreen.js"
+    },
+    "./fields": {
+      "types": "./dist/fields/Fields.d.ts",
+      "default": "./dist/fields/Fields.js"
+    },
+    "./figures": {
+      "types": "./dist/figures/Figures.d.ts",
+      "default": "./dist/figures/Figures.js"
+    },
+    "./filter-chip": {
+      "types": "./dist/filter-chip/FilterChip.d.ts",
+      "default": "./dist/filter-chip/FilterChip.js"
+    },
+    "./floating-tooltip": {
+      "types": "./dist/floating-tooltip/FloatingTooltip.d.ts",
+      "default": "./dist/floating-tooltip/FloatingTooltip.js"
+    },
+    "./icons": {
+      "types": "./dist/icons/Icons.d.ts",
+      "default": "./dist/icons/Icons.js"
+    },
+    "./info-tip": {
+      "types": "./dist/info-tip/InfoTip.d.ts",
+      "default": "./dist/info-tip/InfoTip.js"
+    },
+    "./inline-confirm": {
+      "types": "./dist/inline-confirm/InlineConfirm.d.ts",
+      "default": "./dist/inline-confirm/InlineConfirm.js"
+    },
+    "./link": {
+      "types": "./dist/link/Link.d.ts",
+      "default": "./dist/link/Link.js"
+    },
+    "./stack": {
+      "types": "./dist/stack/Stack.d.ts",
+      "default": "./dist/stack/Stack.js"
+    },
+    "./code-block": {
+      "types": "./dist/code-block/CodeBlock.d.ts",
+      "default": "./dist/code-block/CodeBlock.js"
+    },
+    "./layout": {
+      "types": "./dist/layout/Layout.d.ts",
+      "default": "./dist/layout/Layout.js"
+    },
+    "./list-filter": {
+      "types": "./dist/list-filter/ListFilter.d.ts",
+      "default": "./dist/list-filter/ListFilter.js"
+    },
+    "./live-figure": {
+      "types": "./dist/live-figure/LiveFigure.d.ts",
+      "default": "./dist/live-figure/LiveFigure.js"
+    },
+    "./locked-note": {
+      "types": "./dist/locked-note/LockedNote.d.ts",
+      "default": "./dist/locked-note/LockedNote.js"
+    },
+    "./order-book": {
+      "types": "./dist/order-book/OrderBookDepth.d.ts",
+      "default": "./dist/order-book/OrderBookDepth.js"
+    },
+    "./overlay": {
+      "types": "./dist/overlay/Overlay.d.ts",
+      "default": "./dist/overlay/Overlay.js"
+    },
+    "./popover": {
+      "types": "./dist/popover/Popover.d.ts",
+      "default": "./dist/popover/Popover.js"
+    },
+    "./range-slider": {
+      "types": "./dist/range-slider/RangeSlider.d.ts",
+      "default": "./dist/range-slider/RangeSlider.js"
+    },
+    "./rows": {
+      "types": "./dist/rows/Rows.d.ts",
+      "default": "./dist/rows/Rows.js"
+    },
+    "./select": {
+      "types": "./dist/select/Select.d.ts",
+      "default": "./dist/select/Select.js"
+    },
+    "./show-more": {
+      "types": "./dist/show-more/ShowMore.d.ts",
+      "default": "./dist/show-more/ShowMore.js"
+    },
+    "./states": {
+      "types": "./dist/states/States.d.ts",
+      "default": "./dist/states/States.js"
+    },
+    "./stats": {
+      "types": "./dist/stats/Stats.d.ts",
+      "default": "./dist/stats/Stats.js"
+    },
+    "./status-pill": {
+      "types": "./dist/status-pill/StatusPill.d.ts",
+      "default": "./dist/status-pill/StatusPill.js"
+    },
+    "./status-tag": {
+      "types": "./dist/status-tag/StatusTag.d.ts",
+      "default": "./dist/status-tag/StatusTag.js"
+    },
+    "./switch": {
+      "types": "./dist/switch/Switch.d.ts",
+      "default": "./dist/switch/Switch.js"
+    },
+    "./table": {
+      "types": "./dist/table/Table.d.ts",
+      "default": "./dist/table/Table.js"
+    },
+    "./tabs": {
+      "types": "./dist/tabs/Tabs.d.ts",
+      "default": "./dist/tabs/Tabs.js"
+    },
+    "./chart-scale": {
+      "types": "./dist/chart-scale/chartScale.d.ts",
+      "default": "./dist/chart-scale/chartScale.js"
+    },
+    "./combo-step": {
+      "types": "./dist/combo-step/comboStep.d.ts",
+      "default": "./dist/combo-step/comboStep.js"
+    },
+    "./command-keys": {
+      "types": "./dist/command-keys/commandKeys.d.ts",
+      "default": "./dist/command-keys/commandKeys.js"
+    },
+    "./compact": {
+      "types": "./dist/compact/compact.d.ts",
+      "default": "./dist/compact/compact.js"
+    },
+    "./format": {
+      "types": "./dist/format/format.d.ts",
+      "default": "./dist/format/format.js"
+    },
+    "./live": {
+      "types": "./dist/live/live.d.ts",
+      "default": "./dist/live/live.js"
+    },
+    "./retry-note": {
+      "types": "./dist/retry-note/RetryNote.d.ts",
+      "default": "./dist/retry-note/RetryNote.js"
+    },
+    "./meter": {
+      "types": "./dist/meter/Meter.d.ts",
+      "default": "./dist/meter/Meter.js"
+    },
+    "./summary-figure": {
+      "types": "./dist/summary-figure/SummaryFigure.d.ts",
+      "default": "./dist/summary-figure/SummaryFigure.js"
+    },
+    "./bars": {
+      "types": "./dist/bars/Bars.d.ts",
+      "default": "./dist/bars/Bars.js"
+    },
+    "./sparkline": {
+      "types": "./dist/sparkline/Sparkline.d.ts",
+      "default": "./dist/sparkline/Sparkline.js"
+    },
+    "./column-chart": {
+      "types": "./dist/column-chart/ColumnChart.d.ts",
+      "default": "./dist/column-chart/ColumnChart.js"
+    },
+    "./chart-math": {
+      "types": "./dist/chart-math/chartMath.d.ts",
+      "default": "./dist/chart-math/chartMath.js"
+    },
+    "./candlestick-chart": {
+      "types": "./dist/candlestick-chart/CandlestickChart.d.ts",
+      "default": "./dist/candlestick-chart/CandlestickChart.js"
+    },
+    "./candlestick-trading": {
+      "types": "./dist/candlestick-chart/trading.d.ts",
+      "default": "./dist/candlestick-chart/trading.js"
+    },
+    "./candlestick-baseline": {
+      "types": "./dist/candlestick-chart/extensions/baseline.d.ts",
+      "default": "./dist/candlestick-chart/extensions/baseline.js"
+    },
+    "./heikin-ashi": {
+      "types": "./dist/candlestick-chart/extensions/heikinAshi.d.ts",
+      "default": "./dist/candlestick-chart/extensions/heikinAshi.js"
+    },
+    "./price-scales": {
+      "types": "./dist/candlestick-chart/extensions/priceScales.d.ts",
+      "default": "./dist/candlestick-chart/extensions/priceScales.js"
+    },
+    "./candlestick-events": {
+      "types": "./dist/candlestick-chart/extensions/events.d.ts",
+      "default": "./dist/candlestick-chart/extensions/events.js"
+    },
+    "./candlestick-levels": {
+      "types": "./dist/candlestick-chart/extensions/levels.d.ts",
+      "default": "./dist/candlestick-chart/extensions/levels.js"
+    },
+    "./indicator-pane-view": {
+      "types": "./dist/candlestick-chart/IndicatorPaneView.d.ts",
+      "default": "./dist/candlestick-chart/IndicatorPaneView.js"
+    },
+    "./chart-indicators": {
+      "types": "./dist/chart-math/indicators.d.ts",
+      "default": "./dist/chart-math/indicators.js"
+    },
+    "./chart-payoff": {
+      "types": "./dist/chart-math/payoff.d.ts",
+      "default": "./dist/chart-math/payoff.js"
+    },
+    "./rsi-indicator": {
+      "types": "./dist/candlestick-chart/indicators/rsi.d.ts",
+      "default": "./dist/candlestick-chart/indicators/rsi.js"
+    },
+    "./macd-indicator": {
+      "types": "./dist/candlestick-chart/indicators/macd.d.ts",
+      "default": "./dist/candlestick-chart/indicators/macd.js"
+    },
+    "./bollinger-indicator": {
+      "types": "./dist/candlestick-chart/indicators/bollinger.d.ts",
+      "default": "./dist/candlestick-chart/indicators/bollinger.js"
+    },
+    "./vwap-indicator": {
+      "types": "./dist/candlestick-chart/indicators/vwap.d.ts",
+      "default": "./dist/candlestick-chart/indicators/vwap.js"
+    },
+    "./performance-chart": {
+      "types": "./dist/performance-chart/PerformanceChart.d.ts",
+      "default": "./dist/performance-chart/PerformanceChart.js"
+    },
+    "./depth-chart": {
+      "types": "./dist/depth-chart/DepthChart.d.ts",
+      "default": "./dist/depth-chart/DepthChart.js"
+    },
+    "./breakdown": {
+      "types": "./dist/breakdown/Breakdown.d.ts",
+      "default": "./dist/breakdown/Breakdown.js"
+    },
+    "./pagination": {
+      "types": "./dist/pagination/Pagination.d.ts",
+      "default": "./dist/pagination/Pagination.js"
+    },
+    "./metric-tile": {
+      "types": "./dist/metric-tile/MetricTile.d.ts",
+      "default": "./dist/metric-tile/MetricTile.js"
+    },
+    "./check-row": {
+      "types": "./dist/check-row/CheckRow.d.ts",
+      "default": "./dist/check-row/CheckRow.js"
+    },
+    "./inline-state": {
+      "types": "./dist/inline-state/InlineState.d.ts",
+      "default": "./dist/inline-state/InlineState.js"
+    },
+    "./key-stats": {
+      "types": "./dist/key-stats/KeyStats.d.ts",
+      "default": "./dist/key-stats/KeyStats.js"
+    },
+    "./fact-list": {
+      "types": "./dist/fact-list/FactList.d.ts",
+      "default": "./dist/fact-list/FactList.js"
+    },
+    "./step-list": {
+      "types": "./dist/step-list/StepList.d.ts",
+      "default": "./dist/step-list/StepList.js"
+    },
+    "./card-link": {
+      "types": "./dist/card-link/CardLink.d.ts",
+      "default": "./dist/card-link/CardLink.js"
+    },
+    "./link-table": {
+      "types": "./dist/link-table/LinkTable.d.ts",
+      "default": "./dist/link-table/LinkTable.js"
+    },
+    "./stock-table": {
+      "types": "./dist/stock-table/StockTable.d.ts",
+      "default": "./dist/stock-table/StockTable.js"
+    },
+    "./market-movers": {
+      "types": "./dist/market-movers/MarketMovers.d.ts",
+      "default": "./dist/market-movers/MarketMovers.js"
+    },
+    "./market-indices": {
+      "types": "./dist/market-indices/MarketIndices.d.ts",
+      "default": "./dist/market-indices/MarketIndices.js"
+    },
+    "./market-status": {
+      "types": "./dist/market-status/MarketStatus.d.ts",
+      "default": "./dist/market-status/MarketStatus.js"
+    },
+    "./price-limit": {
+      "types": "./dist/price-limit/PriceLimitIndicator.d.ts",
+      "default": "./dist/price-limit/PriceLimitIndicator.js"
+    },
+    "./watchlist": {
+      "types": "./dist/watchlist/Watchlist.d.ts",
+      "default": "./dist/watchlist/Watchlist.js"
+    },
+    "./market-heatmap": {
+      "types": "./dist/market-heatmap/MarketHeatmap.d.ts",
+      "default": "./dist/market-heatmap/MarketHeatmap.js"
+    },
+    "./market-breadth": {
+      "types": "./dist/market-breadth/MarketBreadth.d.ts",
+      "default": "./dist/market-breadth/MarketBreadth.js"
+    },
+    "./portfolio": {
+      "types": "./dist/portfolio/portfolio.d.ts",
+      "default": "./dist/portfolio/portfolio.js"
+    },
+    "./holdings-table": {
+      "types": "./dist/holdings-table/HoldingsTable.d.ts",
+      "default": "./dist/holdings-table/HoldingsTable.js"
+    },
+    "./portfolio-allocation": {
+      "types": "./dist/portfolio-allocation/PortfolioAllocation.d.ts",
+      "default": "./dist/portfolio-allocation/PortfolioAllocation.js"
+    },
+    "./portfolio-overview": {
+      "types": "./dist/portfolio-overview/PortfolioOverview.d.ts",
+      "default": "./dist/portfolio-overview/PortfolioOverview.js"
+    },
+    "./dividend-history": {
+      "types": "./dist/dividend-history/DividendHistory.d.ts",
+      "default": "./dist/dividend-history/DividendHistory.js"
+    },
+    "./transaction-history": {
+      "types": "./dist/transaction-history/TransactionHistory.d.ts",
+      "default": "./dist/transaction-history/TransactionHistory.js"
+    },
+    "./ledger": {
+      "types": "./dist/ledger/ledger.d.ts",
+      "default": "./dist/ledger/ledger.js"
+    },
+    "./debit-credit": {
+      "types": "./dist/debit-credit/DebitCredit.d.ts",
+      "default": "./dist/debit-credit/DebitCredit.js"
+    },
+    "./ledger-table": {
+      "types": "./dist/ledger-table/LedgerTable.d.ts",
+      "default": "./dist/ledger-table/LedgerTable.js"
+    },
+    "./journal-entry": {
+      "types": "./dist/journal-entry/JournalEntryView.d.ts",
+      "default": "./dist/journal-entry/JournalEntryView.js"
+    },
+    "./trial-balance": {
+      "types": "./dist/trial-balance/TrialBalance.d.ts",
+      "default": "./dist/trial-balance/TrialBalance.js"
+    },
+    "./statement-table": {
+      "types": "./dist/statement-table/StatementTable.d.ts",
+      "default": "./dist/statement-table/StatementTable.js"
+    },
+    "./payment-status": {
+      "types": "./dist/payment-status/PaymentStatus.d.ts",
+      "default": "./dist/payment-status/PaymentStatus.js"
+    },
+    "./banking": {
+      "types": "./dist/banking/banking.d.ts",
+      "default": "./dist/banking/banking.js"
+    },
+    "./account-number": {
+      "types": "./dist/account-number/AccountNumber.d.ts",
+      "default": "./dist/account-number/AccountNumber.js"
+    },
+    "./bank-account-card": {
+      "types": "./dist/bank-account-card/BankAccountCard.d.ts",
+      "default": "./dist/bank-account-card/BankAccountCard.js"
+    },
+    "./transaction-list": {
+      "types": "./dist/transaction-list/TransactionList.d.ts",
+      "default": "./dist/transaction-list/TransactionList.js"
+    },
+    "./transaction-status": {
+      "types": "./dist/transaction-status/TransactionStatus.d.ts",
+      "default": "./dist/transaction-status/TransactionStatus.js"
+    },
+    "./payment-receipt": {
+      "types": "./dist/payment-receipt/PaymentReceipt.d.ts",
+      "default": "./dist/payment-receipt/PaymentReceipt.js"
+    },
+    "./payment-timeline": {
+      "types": "./dist/payment-timeline/PaymentTimeline.d.ts",
+      "default": "./dist/payment-timeline/PaymentTimeline.js"
+    },
+    "./bill-summary": {
+      "types": "./dist/bill-summary/BillSummary.d.ts",
+      "default": "./dist/bill-summary/BillSummary.js"
+    },
+    "./beneficiary-selector": {
+      "types": "./dist/beneficiary-selector/BeneficiarySelector.d.ts",
+      "default": "./dist/beneficiary-selector/BeneficiarySelector.js"
+    },
+    "./period-selector": {
+      "types": "./dist/period-selector/FinancialPeriodSelector.d.ts",
+      "default": "./dist/period-selector/FinancialPeriodSelector.js"
+    },
+    "./nepse-fees": {
+      "types": "./dist/nepse-fees/fees.d.ts",
+      "default": "./dist/nepse-fees/fees.js"
+    },
+    "./order-ticket": {
+      "types": "./dist/order-ticket/OrderTicket.d.ts",
+      "default": "./dist/order-ticket/OrderTicket.js"
+    },
+    "./order-list": {
+      "types": "./dist/order-list/OrderList.d.ts",
+      "default": "./dist/order-list/OrderList.js"
+    },
+    "./trading-halt": {
+      "types": "./dist/trading-halt/TradingHaltBanner.d.ts",
+      "default": "./dist/trading-halt/TradingHaltBanner.js"
+    },
+    "./split-pane": {
+      "types": "./dist/split-pane/SplitPane.d.ts",
+      "default": "./dist/split-pane/SplitPane.js"
+    },
+    "./use-hotkeys": {
+      "types": "./dist/use-hotkeys/useHotkeys.d.ts",
+      "default": "./dist/use-hotkeys/useHotkeys.js"
+    },
+    "./theme": {
+      "types": "./dist/theme/theme.d.ts",
+      "default": "./dist/theme/theme.js"
+    },
+    "./emvco-qr": {
+      "types": "./dist/emvco-qr/emvco.d.ts",
+      "default": "./dist/emvco-qr/emvco.js"
+    },
+    "./qr-code": {
+      "types": "./dist/qr-code/QrCode.d.ts",
+      "default": "./dist/qr-code/QrCode.js"
+    },
+    "./qr-code/matrix": {
+      "types": "./dist/qr-code/matrix.d.ts",
+      "default": "./dist/qr-code/matrix.js"
+    },
+    "./payment-qr-card": {
+      "types": "./dist/payment-qr-card/PaymentQrCard.d.ts",
+      "default": "./dist/payment-qr-card/PaymentQrCard.js"
+    },
+    "./amount-keypad": {
+      "types": "./dist/amount-keypad/AmountKeypad.d.ts",
+      "default": "./dist/amount-keypad/AmountKeypad.js"
+    },
+    "./pin-pad": {
+      "types": "./dist/pin-pad/PinPad.d.ts",
+      "default": "./dist/pin-pad/PinPad.js"
+    },
+    "./nepal/mobile": {
+      "types": "./dist/nepal/mobile.d.ts",
+      "default": "./dist/nepal/mobile.js"
+    },
+    "./mobile-number-input": {
+      "types": "./dist/mobile-number-input/MobileNumberInput.d.ts",
+      "default": "./dist/mobile-number-input/MobileNumberInput.js"
+    },
+    "./lending": {
+      "types": "./dist/lending/lending.d.ts",
+      "default": "./dist/lending/lending.js"
+    },
+    "./invest": {
+      "types": "./dist/invest/invest.d.ts",
+      "default": "./dist/invest/invest.js"
+    },
+    "./risk-meter": {
+      "types": "./dist/risk-meter/RiskMeter.d.ts",
+      "default": "./dist/risk-meter/RiskMeter.js"
+    },
+    "./kyc": {
+      "types": "./dist/kyc/kyc.d.ts",
+      "default": "./dist/kyc/kyc.js"
+    },
+    "./nepal-address-data": {
+      "types": "./dist/nepal-address-data/data.d.ts",
+      "default": "./dist/nepal-address-data/data.js"
+    },
+    "./amortisation-table": {
+      "types": "./dist/amortisation-table/AmortisationTable.d.ts",
+      "default": "./dist/amortisation-table/AmortisationTable.js"
+    },
+    "./loan-calculator": {
+      "types": "./dist/loan-calculator/LoanCalculator.d.ts",
+      "default": "./dist/loan-calculator/LoanCalculator.js"
+    },
+    "./deposit-calculator": {
+      "types": "./dist/deposit-calculator/DepositCalculator.d.ts",
+      "default": "./dist/deposit-calculator/DepositCalculator.js"
+    },
+    "./interest-rate-table": {
+      "types": "./dist/interest-rate-table/InterestRateTable.d.ts",
+      "default": "./dist/interest-rate-table/InterestRateTable.js"
+    },
+    "./id-number-input": {
+      "types": "./dist/id-number-input/IdNumberInput.d.ts",
+      "default": "./dist/id-number-input/IdNumberInput.js"
+    },
+    "./nepal-address-picker": {
+      "types": "./dist/nepal-address-picker/NepalAddressPicker.d.ts",
+      "default": "./dist/nepal-address-picker/NepalAddressPicker.js"
+    },
+    "./document-upload": {
+      "types": "./dist/document-upload/DocumentUpload.d.ts",
+      "default": "./dist/document-upload/DocumentUpload.js"
+    },
+    "./onboarding-wizard": {
+      "types": "./dist/onboarding-wizard/OnboardingWizard.d.ts",
+      "default": "./dist/onboarding-wizard/OnboardingWizard.js"
+    },
+    "./remittance-tracker": {
+      "types": "./dist/remittance-tracker/RemittanceTracker.d.ts",
+      "default": "./dist/remittance-tracker/RemittanceTracker.js"
+    },
+    "./insurance-premium-card": {
+      "types": "./dist/insurance-premium-card/InsurancePremiumCard.d.ts",
+      "default": "./dist/insurance-premium-card/InsurancePremiumCard.js"
+    },
+    "./trust": {
+      "types": "./dist/trust/spoofing.d.ts",
+      "default": "./dist/trust/spoofing.js"
+    },
+    "./money/iso4217": {
+      "types": "./dist/money/iso4217.d.ts",
+      "default": "./dist/money/iso4217.js"
+    },
+    "./transfer-review": {
+      "types": "./dist/transfer-review/TransferReview.d.ts",
+      "default": "./dist/transfer-review/TransferReview.js"
+    },
+    "./payee-verification": {
+      "types": "./dist/payee-verification/PayeeVerification.d.ts",
+      "default": "./dist/payee-verification/PayeeVerification.js"
+    },
+    "./hold-to-confirm": {
+      "types": "./dist/hold-to-confirm/HoldToConfirm.d.ts",
+      "default": "./dist/hold-to-confirm/HoldToConfirm.js"
+    },
+    "./session-timeout": {
+      "types": "./dist/session-timeout/SessionTimeoutWarning.d.ts",
+      "default": "./dist/session-timeout/SessionTimeoutWarning.js"
+    },
+    "./scam-warning": {
+      "types": "./dist/scam-warning/ScamWarning.d.ts",
+      "default": "./dist/scam-warning/ScamWarning.js"
+    },
+    "./secure-field": {
+      "types": "./dist/secure-field/SecureField.d.ts",
+      "default": "./dist/secure-field/SecureField.js"
+    },
+    "./payments": {
+      "types": "./dist/payments/payments.d.ts",
+      "default": "./dist/payments/payments.js"
+    },
+    "./payment-fields": {
+      "types": "./dist/payment-fields/PaymentFields.d.ts",
+      "default": "./dist/payment-fields/PaymentFields.js"
+    },
+    "./locale": {
+      "types": "./dist/locale/locale.d.ts",
+      "default": "./dist/locale/locale.js"
+    },
+    "./locale/ne": {
+      "types": "./dist/locale/ne.d.ts",
+      "default": "./dist/locale/ne.js"
+    },
+    "./locale/hi": {
+      "types": "./dist/locale/hi.d.ts",
+      "default": "./dist/locale/hi.js"
+    },
+    "./locale/bn": {
+      "types": "./dist/locale/bn.d.ts",
+      "default": "./dist/locale/bn.js"
+    },
+    "./styles.css": {
+      "types": "./dist/styles.css.d.ts",
+      "default": "./dist/styles.css"
+    },
+    "./tokens.css": {
+      "types": "./dist/tokens.css.d.ts",
+      "default": "./dist/tokens.css"
+    },
+    "./fx-rate": {
+      "types": "./dist/fx-rate/FxRate.d.ts",
+      "default": "./dist/fx-rate/FxRate.js"
+    },
+    "./data-freshness": {
+      "types": "./dist/data-freshness/DataFreshness.d.ts",
+      "default": "./dist/data-freshness/DataFreshness.js"
+    },
+    "./status-banner": {
+      "types": "./dist/status-banner/StatusBanner.d.ts",
+      "default": "./dist/status-banner/StatusBanner.js"
+    },
+    "./menu": {
+      "types": "./dist/menu/Menu.d.ts",
+      "default": "./dist/menu/Menu.js"
+    },
+    "./row-menu": {
+      "types": "./dist/row-menu/RowMenu.d.ts",
+      "default": "./dist/row-menu/RowMenu.js"
+    },
+    "./breadcrumb": {
+      "types": "./dist/breadcrumb/Breadcrumb.d.ts",
+      "default": "./dist/breadcrumb/Breadcrumb.js"
+    },
+    "./notification-bell": {
+      "types": "./dist/notification-bell/NotificationBell.d.ts",
+      "default": "./dist/notification-bell/NotificationBell.js"
+    },
+    "./inbox-list": {
+      "types": "./dist/inbox-list/InboxList.d.ts",
+      "default": "./dist/inbox-list/InboxList.js"
+    },
+    "./bottom-tab-bar": {
+      "types": "./dist/bottom-tab-bar/BottomTabBar.d.ts",
+      "default": "./dist/bottom-tab-bar/BottomTabBar.js"
+    },
+    "./reorder-list": {
+      "types": "./dist/reorder-list/ReorderList.d.ts",
+      "default": "./dist/reorder-list/ReorderList.js"
+    },
+    "./checklist": {
+      "types": "./dist/checklist/Checklist.d.ts",
+      "default": "./dist/checklist/Checklist.js"
+    },
+    "./locked-cell": {
+      "types": "./dist/locked-cell/LockedCell.d.ts",
+      "default": "./dist/locked-cell/LockedCell.js"
+    },
+    "./locked-preview": {
+      "types": "./dist/locked-preview/LockedPreview.d.ts",
+      "default": "./dist/locked-preview/LockedPreview.js"
+    },
+    "./accordion": {
+      "types": "./dist/accordion/Accordion.d.ts",
+      "default": "./dist/accordion/Accordion.js"
+    },
+    "./instrument-header": {
+      "types": "./dist/instrument-header/InstrumentHeader.d.ts",
+      "default": "./dist/instrument-header/InstrumentHeader.js"
+    },
+    "./broker-badge": {
+      "types": "./dist/broker-badge/BrokerBadge.d.ts",
+      "default": "./dist/broker-badge/BrokerBadge.js"
+    },
+    "./headline-list": {
+      "types": "./dist/headline-list/HeadlineList.d.ts",
+      "default": "./dist/headline-list/HeadlineList.js"
+    },
+    "./rating-scale": {
+      "types": "./dist/rating-scale/RatingScale.d.ts",
+      "default": "./dist/rating-scale/RatingScale.js"
+    },
+    "./rating-chip": {
+      "types": "./dist/rating-chip/RatingChip.d.ts",
+      "default": "./dist/rating-chip/RatingChip.js"
+    },
+    "./rating-change-row": {
+      "types": "./dist/rating-change-row/RatingChangeRow.d.ts",
+      "default": "./dist/rating-change-row/RatingChangeRow.js"
+    },
+    "./month-strip": {
+      "types": "./dist/month-strip/MonthStrip.d.ts",
+      "default": "./dist/month-strip/MonthStrip.js"
+    },
+    "./bar-list": {
+      "types": "./dist/bar-list/BarList.d.ts",
+      "default": "./dist/bar-list/BarList.js"
+    },
+    "./alert-row": {
+      "types": "./dist/alert-row/AlertRow.d.ts",
+      "default": "./dist/alert-row/AlertRow.js"
+    },
+    "./alert-summary": {
+      "types": "./dist/alert-summary/AlertSummary.d.ts",
+      "default": "./dist/alert-summary/AlertSummary.js"
+    },
+    "./alert-distance": {
+      "types": "./dist/alert-distance/alertDistance.d.ts",
+      "default": "./dist/alert-distance/alertDistance.js"
+    },
+    "./alert-target": {
+      "types": "./dist/alert-target/alertTarget.d.ts",
+      "default": "./dist/alert-target/alertTarget.js"
+    },
+    "./chart-a11y": {
+      "types": "./dist/chart-a11y/ChartA11yShell.d.ts",
+      "default": "./dist/chart-a11y/ChartA11yShell.js"
+    },
+    "./waterfall-chart": {
+      "types": "./dist/waterfall-chart/WaterfallChart.d.ts",
+      "default": "./dist/waterfall-chart/WaterfallChart.js"
+    },
+    "./cash-flow-chart": {
+      "types": "./dist/cash-flow-chart/CashFlowChart.d.ts",
+      "default": "./dist/cash-flow-chart/CashFlowChart.js"
+    },
+    "./net-worth-chart": {
+      "types": "./dist/net-worth-chart/NetWorthChart.d.ts",
+      "default": "./dist/net-worth-chart/NetWorthChart.js"
+    },
+    "./range-selector": {
+      "types": "./dist/range-selector/RangeSelector.d.ts",
+      "default": "./dist/range-selector/RangeSelector.js"
+    },
+    "./sankey-chart": {
+      "types": "./dist/sankey-chart/SankeyChart.d.ts",
+      "default": "./dist/sankey-chart/SankeyChart.js"
+    },
+    "./earnings-chart": {
+      "types": "./dist/earnings-chart/EarningsChart.d.ts",
+      "default": "./dist/earnings-chart/EarningsChart.js"
+    },
+    "./balance-history-chart": {
+      "types": "./dist/balance-history-chart/BalanceHistoryChart.d.ts",
+      "default": "./dist/balance-history-chart/BalanceHistoryChart.js"
+    },
+    "./payoff-chart": {
+      "types": "./dist/payoff-chart/PayoffChart.d.ts",
+      "default": "./dist/payoff-chart/PayoffChart.js"
+    },
+    "./volatility-smile": {
+      "types": "./dist/volatility-smile/VolatilitySmile.d.ts",
+      "default": "./dist/volatility-smile/VolatilitySmile.js"
+    },
+    "./economic-calendar": {
+      "types": "./dist/economic-calendar/EconomicCalendar.d.ts",
+      "default": "./dist/economic-calendar/EconomicCalendar.js"
+    },
+    "./earnings-calendar": {
+      "types": "./dist/earnings-calendar/EarningsCalendar.d.ts",
+      "default": "./dist/earnings-calendar/EarningsCalendar.js"
+    },
+    "./punji-icon": {
+      "types": "./dist/punji-icon/PunjiIcon.d.ts",
+      "default": "./dist/punji-icon/PunjiIcon.js"
+    },
+    "./css/*.css": {
+      "types": "./dist/css/*.css.d.ts",
+      "default": "./dist/css/*.css"
+    },
+    "./package.json": "./package.json",
+    "./nepal": {
+      "types": "./dist/nepal/nepal.d.ts",
+      "default": "./dist/nepal/nepal.js"
+    },
+    "./financial": {
+      "types": "./dist/financial/financial.d.ts",
+      "default": "./dist/financial/financial.js"
+    },
+    "./money": {
+      "types": "./dist/money/money.d.ts",
+      "default": "./dist/money/money.js"
+    },
+    "./money-display": {
+      "types": "./dist/money-display/MoneyDisplay.d.ts",
+      "default": "./dist/money-display/MoneyDisplay.js"
+    },
+    "./price-change": {
+      "types": "./dist/price-change/PriceChange.d.ts",
+      "default": "./dist/price-change/PriceChange.js"
+    },
+    "./currency-input": {
+      "types": "./dist/currency-input/CurrencyInput.d.ts",
+      "default": "./dist/currency-input/CurrencyInput.js"
+    },
+    "./calculations": {
+      "types": "./dist/calculations/calculations.d.ts",
+      "default": "./dist/calculations/calculations.js"
+    },
+    "./nepal/format": {
+      "types": "./dist/nepal/format.d.ts",
+      "default": "./dist/nepal/format.js"
+    },
+    "./nepal/calendar": {
+      "types": "./dist/nepal/calendar.d.ts",
+      "default": "./dist/nepal/calendar.js"
+    },
+    "./nepal/money": {
+      "types": "./dist/nepal/money.d.ts",
+      "default": "./dist/nepal/money.js"
+    },
+    "./nepal/decimal": {
+      "types": "./dist/nepal/decimal.d.ts",
+      "default": "./dist/nepal/decimal.js"
+    },
+    "./nepal/financial-format": {
+      "types": "./dist/nepal/financial-format.d.ts",
+      "default": "./dist/nepal/financial-format.js"
+    },
+    "./use-media-query": {
+      "types": "./dist/use-media-query/useMediaQuery.d.ts",
+      "default": "./dist/use-media-query/useMediaQuery.js"
+    },
+    "./use-hydrated": {
+      "types": "./dist/use-hydrated/useHydrated.d.ts",
+      "default": "./dist/use-hydrated/useHydrated.js"
+    },
+    "./stable-order": {
+      "types": "./dist/stable-order/useStableOrder.d.ts",
+      "default": "./dist/stable-order/useStableOrder.js"
+    },
+    "./stable-order/keep-order": {
+      "types": "./dist/stable-order/keepOrder.d.ts",
+      "default": "./dist/stable-order/keepOrder.js"
+    },
+    "./nepal/date-only": {
+      "types": "./dist/nepal/date-only.d.ts",
+      "default": "./dist/nepal/date-only.js"
+    },
+    "./nepal/market-format": {
+      "types": "./dist/nepal/market-format.d.ts",
+      "default": "./dist/nepal/market-format.js"
+    },
+    "./calendar": {
+      "types": "./dist/calendar/Calendar.d.ts",
+      "default": "./dist/calendar/Calendar.js"
+    },
+    "./date-range-presets": {
+      "types": "./dist/date-range-presets/presets.d.ts",
+      "default": "./dist/date-range-presets/presets.js"
+    },
+    "./date-range-presets/nepal": {
+      "types": "./dist/date-range-presets/nepal.d.ts",
+      "default": "./dist/date-range-presets/nepal.js"
+    },
+    "./percentage-input": {
+      "types": "./dist/percentage-input/PercentageInput.d.ts",
+      "default": "./dist/percentage-input/PercentageInput.js"
+    },
+    "./otp-input": {
+      "types": "./dist/otp-input/OtpInput.d.ts",
+      "default": "./dist/otp-input/OtpInput.js"
+    },
+    "./statement-upload": {
+      "types": "./dist/statement-upload/StatementUpload.d.ts",
+      "default": "./dist/statement-upload/StatementUpload.js"
+    },
+    "./date-picker": {
+      "types": "./dist/date-picker/DatePicker.d.ts",
+      "default": "./dist/date-picker/DatePicker.js"
+    },
+    "./hooks": {
+      "types": "./dist/hooks/hooks.d.ts",
+      "default": "./dist/hooks/hooks.js"
+    },
+    "./export": {
+      "types": "./dist/export/export.d.ts",
+      "default": "./dist/export/export.js"
+    },
+    "./download": {
+      "types": "./dist/download/downloadText.d.ts",
+      "default": "./dist/download/downloadText.js"
+    },
+    "./use-debounce": {
+      "types": "./dist/use-debounce/useDebounce.d.ts",
+      "default": "./dist/use-debounce/useDebounce.js"
+    },
+    "./use-throttle": {
+      "types": "./dist/use-throttle/useThrottle.d.ts",
+      "default": "./dist/use-throttle/useThrottle.js"
+    },
+    "./use-controllable-state": {
+      "types": "./dist/use-controllable-state/useControllableState.d.ts",
+      "default": "./dist/use-controllable-state/useControllableState.js"
+    },
+    "./use-previous": {
+      "types": "./dist/use-previous/usePrevious.d.ts",
+      "default": "./dist/use-previous/usePrevious.js"
+    },
+    "./use-toggle": {
+      "types": "./dist/use-toggle/useToggle.d.ts",
+      "default": "./dist/use-toggle/useToggle.js"
+    },
+    "./use-clipboard": {
+      "types": "./dist/use-clipboard/useClipboard.d.ts",
+      "default": "./dist/use-clipboard/useClipboard.js"
+    },
+    "./use-storage": {
+      "types": "./dist/use-storage/useStorage.d.ts",
+      "default": "./dist/use-storage/useStorage.js"
+    },
+    "./use-click-outside": {
+      "types": "./dist/use-click-outside/useClickOutside.d.ts",
+      "default": "./dist/use-click-outside/useClickOutside.js"
+    },
+    "./use-pagination": {
+      "types": "./dist/use-pagination/usePagination.d.ts",
+      "default": "./dist/use-pagination/usePagination.js"
+    },
+    "./use-table-selection": {
+      "types": "./dist/use-table-selection/useTableSelection.d.ts",
+      "default": "./dist/use-table-selection/useTableSelection.js"
+    },
+    "./use-column-visibility": {
+      "types": "./dist/use-column-visibility/useColumnVisibility.d.ts",
+      "default": "./dist/use-column-visibility/useColumnVisibility.js"
+    },
+    "./virtual-table": {
+      "types": "./dist/virtual-table/VirtualFinancialTable.d.ts",
+      "default": "./dist/virtual-table/VirtualFinancialTable.js"
+    },
+    "./table-core": {
+      "types": "./dist/table-core/tableCore.d.ts",
+      "default": "./dist/table-core/tableCore.js"
+    },
+    "./tanstack-table": {
+      "types": "./dist/tanstack-table/tanstackTable.d.ts",
+      "default": "./dist/tanstack-table/tanstackTable.js"
+    },
+    "./ag-grid": {
+      "types": "./dist/ag-grid/agGrid.d.ts",
+      "default": "./dist/ag-grid/agGrid.js"
+    },
+    "./mui-x-grid": {
+      "types": "./dist/mui-x-grid/muiXGrid.d.ts",
+      "default": "./dist/mui-x-grid/muiXGrid.js"
+    },
+    "./table-totals": {
+      "types": "./dist/table-totals/tableTotals.d.ts",
+      "default": "./dist/table-totals/tableTotals.js"
+    },
+    "./table-presets": {
+      "types": "./dist/table-presets/tablePresets.d.ts",
+      "default": "./dist/table-presets/tablePresets.js"
+    },
+    "./table-export": {
+      "types": "./dist/table-export/TableExport.d.ts",
+      "default": "./dist/table-export/TableExport.js"
+    },
+    "./share-issues": {
+      "types": "./dist/share-issues/share-issues.d.ts",
+      "default": "./dist/share-issues/share-issues.js"
+    },
+    "./issue-card": {
+      "types": "./dist/issue-card/IssueCard.d.ts",
+      "default": "./dist/issue-card/IssueCard.js"
+    },
+    "./apply-issue-form": {
+      "types": "./dist/apply-issue-form/ApplyIssueForm.d.ts",
+      "default": "./dist/apply-issue-form/ApplyIssueForm.js"
+    },
+    "./boid-input": {
+      "types": "./dist/boid-input/BoidInput.d.ts",
+      "default": "./dist/boid-input/BoidInput.js"
+    },
+    "./allotment-checker": {
+      "types": "./dist/allotment-checker/AllotmentChecker.d.ts",
+      "default": "./dist/allotment-checker/AllotmentChecker.js"
+    },
+    "./demat-account-card": {
+      "types": "./dist/demat-account-card/DematAccountCard.d.ts",
+      "default": "./dist/demat-account-card/DematAccountCard.js"
+    },
+    "./corporate-action-timeline": {
+      "types": "./dist/corporate-action-timeline/CorporateActionTimeline.d.ts",
+      "default": "./dist/corporate-action-timeline/CorporateActionTimeline.js"
+    },
+    "./edis-confirmation": {
+      "types": "./dist/edis-confirmation/EdisConfirmation.d.ts",
+      "default": "./dist/edis-confirmation/EdisConfirmation.js"
+    },
+    "./tax": {
+      "types": "./dist/tax/tax.d.ts",
+      "default": "./dist/tax/tax.js"
+    },
+    "./pan-input": {
+      "types": "./dist/pan-input/PanInput.d.ts",
+      "default": "./dist/pan-input/PanInput.js"
+    },
+    "./tax-invoice": {
+      "types": "./dist/tax-invoice/TaxInvoice.d.ts",
+      "default": "./dist/tax-invoice/TaxInvoice.js"
+    },
+    "./line-item-editor": {
+      "types": "./dist/line-item-editor/LineItemEditor.d.ts",
+      "default": "./dist/line-item-editor/LineItemEditor.js"
+    },
+    "./income-tax-calculator": {
+      "types": "./dist/income-tax-calculator/IncomeTaxCalculator.d.ts",
+      "default": "./dist/income-tax-calculator/IncomeTaxCalculator.js"
+    },
+    "./payslip": {
+      "types": "./dist/payslip/Payslip.d.ts",
+      "default": "./dist/payslip/Payslip.js"
+    },
+    "./aging-table": {
+      "types": "./dist/aging-table/AgingTable.d.ts",
+      "default": "./dist/aging-table/AgingTable.js"
+    },
+    "./tds-summary": {
+      "types": "./dist/tds-summary/TdsSummary.d.ts",
+      "default": "./dist/tds-summary/TdsSummary.js"
+    },
+    "./reconciliation-matcher": {
+      "types": "./dist/reconciliation-matcher/ReconciliationMatcher.d.ts",
+      "default": "./dist/reconciliation-matcher/ReconciliationMatcher.js"
+    },
+    "./score-radar": {
+      "types": "./dist/score-radar/ScoreRadar.d.ts",
+      "default": "./dist/score-radar/ScoreRadar.js"
+    },
+    "./fair-value-bar": {
+      "types": "./dist/fair-value-bar/FairValueBar.d.ts",
+      "default": "./dist/fair-value-bar/FairValueBar.js"
+    },
+    "./price-target-chart": {
+      "types": "./dist/price-target-chart/PriceTargetChart.d.ts",
+      "default": "./dist/price-target-chart/PriceTargetChart.js"
+    },
+    "./theme-provider": {
+      "types": "./dist/theme-provider/ThemeProvider.d.ts",
+      "default": "./dist/theme-provider/ThemeProvider.js"
+    },
+    "./private-amount": {
+      "types": "./dist/private-amount/PrivateAmount.d.ts",
+      "default": "./dist/private-amount/PrivateAmount.js"
+    },
+    "./skip-link": {
+      "types": "./dist/skip-link/SkipLink.d.ts",
+      "default": "./dist/skip-link/SkipLink.js"
+    },
+    "./route-announcer": {
+      "types": "./dist/route-announcer/RouteAnnouncer.d.ts",
+      "default": "./dist/route-announcer/RouteAnnouncer.js"
+    },
+    "./card-section": {
+      "types": "./dist/card-section/CardSection.d.ts",
+      "default": "./dist/card-section/CardSection.js"
+    },
+    "./setting-row": {
+      "types": "./dist/setting-row/SettingRow.d.ts",
+      "default": "./dist/setting-row/SettingRow.js"
+    },
+    "./link-row": {
+      "types": "./dist/link-row/LinkRow.d.ts",
+      "default": "./dist/link-row/LinkRow.js"
+    },
+    "./lightweight-charts": {
+      "types": "./dist/lightweight-charts/lightweightCharts.d.ts",
+      "default": "./dist/lightweight-charts/lightweightCharts.js"
+    },
+    "./echarts": {
+      "types": "./dist/echarts/echarts.d.ts",
+      "default": "./dist/echarts/echarts.js"
+    },
+    "./klinecharts": {
+      "types": "./dist/klinecharts/klinecharts.d.ts",
+      "default": "./dist/klinecharts/klinecharts.js"
+    },
+    "./scroll-table": {
+      "types": "./dist/scroll-table/ScrollTable.d.ts",
+      "default": "./dist/scroll-table/ScrollTable.js"
+    },
+    "./article": {
+      "types": "./dist/article/Article.d.ts",
+      "default": "./dist/article/Article.js"
+    },
+    "./article-toc": {
+      "types": "./dist/article/extractToc.d.ts",
+      "default": "./dist/article/extractToc.js"
+    },
+    "./faq-json-ld": {
+      "types": "./dist/faq/jsonLd.d.ts",
+      "default": "./dist/faq/jsonLd.js"
+    },
+    "./faq": {
+      "types": "./dist/faq/Faq.d.ts",
+      "default": "./dist/faq/Faq.js"
+    },
+    "./prompt-card": {
+      "types": "./dist/prompt-card/PromptCard.d.ts",
+      "default": "./dist/prompt-card/PromptCard.js"
+    },
+    "./range-editor": {
+      "types": "./dist/range-editor/RangeEditor.d.ts",
+      "default": "./dist/range-editor/RangeEditor.js"
+    },
+    "./filter-menu": {
+      "types": "./dist/filter-menu/FilterMenu.d.ts",
+      "default": "./dist/filter-menu/FilterMenu.js"
+    },
+    "./preset-tile": {
+      "types": "./dist/preset-tile/PresetTile.d.ts",
+      "default": "./dist/preset-tile/PresetTile.js"
+    },
+    "./filter-bar": {
+      "types": "./dist/filter-bar/FilterBar.d.ts",
+      "default": "./dist/filter-bar/FilterBar.js"
+    },
+    "./filter-url": {
+      "types": "./dist/filter-url/FilterUrl.d.ts",
+      "default": "./dist/filter-url/FilterUrl.js"
+    },
+    "./use-url-filters": {
+      "types": "./dist/use-url-filters/useUrlFilters.d.ts",
+      "default": "./dist/use-url-filters/useUrlFilters.js"
+    },
+    "./month-grid": {
+      "types": "./dist/month-grid/MonthGrid.d.ts",
+      "default": "./dist/month-grid/MonthGrid.js"
+    },
+    "./returns-heat-table": {
+      "types": "./dist/returns-heat-table/ReturnsHeatTable.d.ts",
+      "default": "./dist/returns-heat-table/ReturnsHeatTable.js"
+    },
+    "./histogram": {
+      "types": "./dist/histogram/Histogram.d.ts",
+      "default": "./dist/histogram/Histogram.js"
+    },
+    "./correlation-matrix": {
+      "types": "./dist/correlation-matrix/CorrelationMatrix.d.ts",
+      "default": "./dist/correlation-matrix/CorrelationMatrix.js"
+    },
+    "./chart-price-only": {
+      "types": "./dist/chart-math/priceOnly.d.ts",
+      "default": "./dist/chart-math/priceOnly.js"
+    },
+    "./chart-breadth": {
+      "types": "./dist/chart-math/breadth.d.ts",
+      "default": "./dist/chart-math/breadth.js"
+    },
+    "./price-only-chart": {
+      "types": "./dist/price-only-chart/PriceOnlyChart.d.ts",
+      "default": "./dist/price-only-chart/PriceOnlyChart.js"
+    },
+    "./renko-type": {
+      "types": "./dist/price-only-chart/types/renko.d.ts",
+      "default": "./dist/price-only-chart/types/renko.js"
+    },
+    "./kagi-type": {
+      "types": "./dist/price-only-chart/types/kagi.d.ts",
+      "default": "./dist/price-only-chart/types/kagi.js"
+    },
+    "./point-figure-type": {
+      "types": "./dist/price-only-chart/types/pointFigure.d.ts",
+      "default": "./dist/price-only-chart/types/pointFigure.js"
+    },
+    "./line-break-type": {
+      "types": "./dist/price-only-chart/types/lineBreak.d.ts",
+      "default": "./dist/price-only-chart/types/lineBreak.js"
+    },
+    "./range-bars-type": {
+      "types": "./dist/price-only-chart/types/rangeBars.d.ts",
+      "default": "./dist/price-only-chart/types/rangeBars.js"
+    },
+    "./breadth-chart": {
+      "types": "./dist/breadth-chart/BreadthChart.d.ts",
+      "default": "./dist/breadth-chart/BreadthChart.js"
+    },
+    "./fan-chart": {
+      "types": "./dist/fan-chart/FanChart.d.ts",
+      "default": "./dist/fan-chart/FanChart.js"
+    },
+    "./rolling-returns-chart": {
+      "types": "./dist/rolling-returns-chart/RollingReturnsChart.d.ts",
+      "default": "./dist/rolling-returns-chart/RollingReturnsChart.js"
+    },
+    "./risk-return-scatter": {
+      "types": "./dist/risk-return-scatter/RiskReturnScatter.d.ts",
+      "default": "./dist/risk-return-scatter/RiskReturnScatter.js"
+    },
+    "./yield-curve-chart": {
+      "types": "./dist/yield-curve-chart/YieldCurveChart.d.ts",
+      "default": "./dist/yield-curve-chart/YieldCurveChart.js"
+    },
+    "./style-grid": {
+      "types": "./dist/style-grid/StyleGrid.d.ts",
+      "default": "./dist/style-grid/StyleGrid.js"
+    },
+    "./seasonality-chart": {
+      "types": "./dist/seasonality-chart/SeasonalityChart.d.ts",
+      "default": "./dist/seasonality-chart/SeasonalityChart.js"
+    },
+    "./market-heatmap-grouped": {
+      "types": "./dist/market-heatmap/GroupedMarketHeatmap.d.ts",
+      "default": "./dist/market-heatmap/GroupedMarketHeatmap.js"
+    },
+    "./volume-profile": {
+      "types": "./dist/volume-profile/VolumeProfile.d.ts",
+      "default": "./dist/volume-profile/VolumeProfile.js"
+    }
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "node scripts/clean.mjs && tsc -p tsconfig.build.json && node scripts/build-css.mjs",
+    "lint": "oxlint --max-warnings 0 --deny-warnings src test scripts packages examples portal site fixtures playwright.config.ts && node scripts/check-css.mjs && node scripts/check-contrast.mjs && node scripts/check-source.mjs && node scripts/check-boundaries.mjs && node scripts/check-api-conventions.mjs && node scripts/check-changesets.mjs && node packages/eslint-plugin-punji/scripts/generate-subpath-map.mjs --check",
+    "sync": "node scripts/sync-from-web.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:types": "vitest run --typecheck.only",
+    "test:deep": "FC_NUM_RUNS=2000 vitest run",
+    "size": "size-limit",
+    "check:publint": "publint --strict",
+    "check:types": "attw --pack . --profile esm-only --exclude-entrypoints styles.css tokens.css \"css/*.css\" package.json",
+    "check:package": "npm run check:publint && npm run check:types && node scripts/check-pack.mjs && npm run check:exports",
+    "check:lockfile": "lockfile-lint --path package-lock.json --type npm --allowed-hosts npm --validate-https --validate-integrity",
+    "verify": "npm run lint && npm run typecheck && npm run test && npm run build && npm run size && npm run check:package && npm run build:examples && npm run typecheck:examples && npm run typecheck:portal && npm run typecheck:visual && npm run typecheck:site && npm run test:apps && npm run site:build && npm run check:seo && npm run check:examples",
+    "verify:deep": "npm run verify && npm run test:deep",
+    "changeset": "changeset",
+    "version-packages": "changeset version && node scripts/sync-template-versions.mjs && npm install --package-lock-only --ignore-scripts",
+    "release": "echo \"Publishing runs only in .github/workflows/release.yml (publish job)\" && exit 1",
+    "audit:web": "node scripts/audit-web.mjs",
+    "examples": "vite examples --host 127.0.0.1",
+    "build:examples": "vite build examples",
+    "prepack": "npm run build",
+    "check:exports": "node scripts/check-exports.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "typecheck:examples": "tsc -p examples/tsconfig.json --noEmit",
+    "check:examples": "node scripts/check-examples.mjs",
+    "portal": "npm run build && node scripts/portal.mjs",
+    "typecheck:portal": "tsc -p portal/tsconfig.json --noEmit",
+    "check:portal": "node scripts/check-portal.mjs",
+    "check:calendar": "node scripts/check-calendar.mjs",
+    "check:fields": "node scripts/check-fields.mjs",
+    "check:select": "node scripts/check-select.mjs",
+    "check:table": "node scripts/check-table.mjs",
+    "visual:serve": "npm run build && vite build test/visual && vite preview test/visual",
+    "test:visual": "playwright test",
+    "test:visual:docker": "node scripts/visual-docker.mjs",
+    "test:visual:update": "node scripts/visual-docker.mjs --update-snapshots",
+    "typecheck:visual": "tsc -p test/visual/tsconfig.json --noEmit",
+    "site:gen": "node scripts/site-gen.mjs",
+    "site:dev": "npm run build && npm run site:gen && vite site",
+    "site:build": "npm run site:gen && vite build site && vite build site --ssr src/entry-server.tsx --outDir dist-server && node scripts/site-prerender.mjs && node scripts/site-registry.mjs && node scripts/site-headers.mjs",
+    "site:preview": "vite preview site",
+    "typecheck:site": "npm run site:gen && tsc -p site/tsconfig.json --noEmit",
+    "check:site": "node scripts/check-site.mjs",
+    "check:seo": "node scripts/check-seo.mjs && node scripts/check-registry.mjs && node scripts/check-headers.mjs",
+    "site:brand": "node scripts/site-brand.mjs",
+    "check:consumer": "node scripts/check-consumer.mjs",
+    "check:nextjs": "node scripts/check-nextjs.mjs",
+    "dev": "node scripts/dev.mjs",
+    "bench:table": "node scripts/bench-table.mjs",
+    "bench:charts": "node scripts/bench-charts.mjs",
+    "test:apps": "vitest run --config vitest.apps.config.ts",
+    "check:registry": "node scripts/check-registry.mjs",
+    "check:templates": "node scripts/check-templates.mjs",
+    "new:component": "node scripts/new-component.mjs"
+  },
+  "peerDependencies": {
+    "@mui/x-data-grid": "^9.0.0",
+    "@tanstack/react-table": "^9.3.1",
+    "ag-grid-community": "^36.0.0",
+    "echarts": "^6.0.0",
+    "klinecharts": "^10.1.0",
+    "lightweight-charts": "^5.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.5",
+    "@changesets/changelog-github": "1.0.1",
+    "@changesets/cli": "3.0.3",
+    "@mui/x-data-grid": "9.17.0",
+    "@playwright/test": "1.65.0",
+    "@size-limit/preset-small-lib": "14.3.0",
+    "@tanstack/react-table": "9.3.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.0",
+    "ag-grid-community": "36.3.0",
+    "axe-core": "4.14.0",
+    "echarts": "6.1.0",
+    "eslint": "10.14.0",
+    "fast-check": "4.10.2",
+    "jsdom": "30.1.3",
+    "klinecharts": "10.1.0",
+    "lightningcss": "1.33.0",
+    "lightweight-charts": "5.2.1",
+    "lockfile-lint": "5.1.0",
+    "oxlint": "1.92.0",
+    "playwright": "1.65.0",
+    "publint": "0.3.25",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "size-limit": "14.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.6",
+    "vitest": "5.1.0",
+    "wrangler": "4.158.0"
+  },
+  "overrides": {
+    "eslint": {
+      "minimatch": "11.0.1"
+    }
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-table": {
+      "optional": true
+    },
+    "ag-grid-community": {
+      "optional": true
+    },
+    "@mui/x-data-grid": {
+      "optional": true
+    },
+    "lightweight-charts": {
+      "optional": true
+    },
+    "echarts": {
+      "optional": true
+    },
+    "klinecharts": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+/* Punji UI styles.
+   Styles for PercentageInput. Needs tokens.css, base.css and fields.css (styles.css has everything). */
+@layer punji.components {
+  .kit-field input.pu-percentage-input { text-align: end; font-variant-numeric: var(--pu-font-numeric); unicode-bidi: plaintext }
+  .pu-percent-sign { font: 600 14px / 16px var(--pu-font-body); color: var(--pu-color-text-muted) }
+}
